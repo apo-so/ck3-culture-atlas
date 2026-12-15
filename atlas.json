@@ -1,0 +1,12 @@
+{
+ "file": "CK3-Culture-Atlas.html",
+ "version": "v0.1.0",
+ "game_build": 27144411,
+ "collections": {
+  "C": 255,
+  "P": 163,
+  "T": 208,
+  "I": 134
+ },
+ "has_special_view": false
+}
