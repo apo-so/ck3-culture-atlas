@@ -1,4 +1,5 @@
 """Optional checks for the actual offline HTML using Playwright."""
+
 import argparse
 import json
 from pathlib import Path
@@ -39,10 +40,10 @@ def run(page, uri, desktop):
     expect(cost).to_have_text("4000 威望")
     open_at(page, uri + "#italian/heritage_arabic/detail/1")
     page.locator('.stock [data-pro="building"]').select_option("曼荼罗寺庙群")
-    page.locator('.stock [data-pro=level][value=IV]').click()
-    expect(page.locator('.stock .total').first).to_contain_text("+4")
+    page.locator(".stock [data-pro=level][value=IV]").click()
+    expect(page.locator(".stock .total").first).to_contain_text("+4")
     page.locator(".stock .steppers select").first.select_option("0")
-    expect(page.locator('.stock .total').first).to_contain_text("0 单位")
+    expect(page.locator(".stock .total").first).to_contain_text("0 单位")
 
 
 def main():
@@ -58,10 +59,16 @@ def main():
             page = browser.new_page(viewport={"width": w, "height": h}, offline=True)
             page.set_default_timeout(9000)
             page.on("pageerror", lambda error: issues.append(str(error)))
-            page.on("console", lambda msg: issues.append(msg.text[:220]) if msg.type == "error" else None)
-            page.on("request", lambda req: issues.append(req.url[:180])
-                    if req.url.startswith(("http:", "https:")) or
-                    (req.url.startswith("file:") and req.resource_type != "document") else None)
+            page.on(
+                "console", lambda msg: issues.append(msg.text[:220]) if msg.type == "error" else None
+            )
+            page.on(
+                "request",
+                lambda req: issues.append(req.url[:180])
+                if req.url.startswith(("http:", "https:"))
+                or (req.url.startswith("file:") and req.resource_type != "document")
+                else None,
+            )
             run(page, uri, w > 800)
             expect(page.locator(".rawphoto, .galleryLink")).to_have_count(0)
             if issues:

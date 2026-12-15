@@ -1,0 +1,3095 @@
+[
+ {
+  "item": "tradition_hit_and_run",
+  "block": "can_pick",
+  "condition": "trigger_if",
+  "expression": [
+   [
+    "limit",
+    "=",
+    [
+     [
+      "OR",
+      "=",
+      [
+       [
+        "NOT",
+        "=",
+        [
+         [
+          "exists",
+          "=",
+          "scope:replacing"
+         ]
+        ]
+       ],
+       [
+        "NOT",
+        "=",
+        [
+         [
+          "scope:replacing",
+          "=",
+          "culture_tradition:tradition_hussar"
+         ]
+        ]
+       ]
+      ]
+     ]
+    ]
+   ],
+   [
+    "NOT",
+    "=",
+    [
+     [
+      "has_cultural_tradition",
+      "=",
+      "tradition_hussar"
+     ]
+    ]
+   ]
+  ],
+  "id": 0,
+  "stage": "选取",
+  "summary": "除非正在替换掉「骠骑兵突袭」，否则文化不能已有它。"
+ },
+ {
+  "item": "tradition_horse_breeder",
+  "block": "is_shown",
+  "condition": "OR",
+  "expression": [
+   [
+    "culture_has_light_cavalry_maa",
+    "=",
+    "yes"
+   ],
+   [
+    "culture_has_heavy_cavalry_maa",
+    "=",
+    "yes"
+   ],
+   [
+    "culture_has_archer_cavalry_maa",
+    "=",
+    "yes"
+   ],
+   [
+    "scope:character",
+    "=",
+    [
+     [
+      "mpo_can_recruit_nomad_maa_trigger",
+      "=",
+      "yes"
+     ]
+    ]
+   ]
+  ],
+  "id": 1,
+  "stage": "显示",
+  "summary": "文化符合原版轻骑兵、重骑兵或弓骑兵任一解锁条件，或选取角色属于游牧政体或拥有「游牧之道」。"
+ },
+ {
+  "item": "tradition_mubarizuns",
+  "block": "can_pick",
+  "condition": "trigger_if",
+  "expression": [
+   [
+    "limit",
+    "=",
+    [
+     [
+      "OR",
+      "=",
+      [
+       [
+        "NOT",
+        "=",
+        [
+         [
+          "exists",
+          "=",
+          "scope:replacing"
+         ]
+        ]
+       ],
+       [
+        "NOT",
+        "=",
+        [
+         [
+          "scope:replacing",
+          "=",
+          "culture_tradition:tradition_warriors_of_the_dry"
+         ]
+        ]
+       ]
+      ]
+     ]
+    ]
+   ],
+   [
+    "NOT",
+    "=",
+    [
+     [
+      "has_cultural_tradition",
+      "=",
+      "tradition_warriors_of_the_dry"
+     ]
+    ]
+   ]
+  ],
+  "id": 2,
+  "stage": "选取",
+  "summary": "除非正在替换掉「干旱战士」，否则文化不能已有它。"
+ },
+ {
+  "item": "tradition_hussar",
+  "block": "can_pick",
+  "condition": "trigger_if",
+  "expression": [
+   [
+    "limit",
+    "=",
+    [
+     [
+      "OR",
+      "=",
+      [
+       [
+        "NOT",
+        "=",
+        [
+         [
+          "exists",
+          "=",
+          "scope:replacing"
+         ]
+        ]
+       ],
+       [
+        "NOT",
+        "=",
+        [
+         [
+          "scope:replacing",
+          "=",
+          "culture_tradition:tradition_hit_and_run"
+         ]
+        ]
+       ]
+      ]
+     ]
+    ]
+   ],
+   [
+    "NOT",
+    "=",
+    [
+     [
+      "has_cultural_tradition",
+      "=",
+      "tradition_hit_and_run"
+     ]
+    ]
+   ]
+  ],
+  "id": 3,
+  "stage": "选取",
+  "summary": "除非正在替换掉「突袭撤退策略」，否则文化不能已有它。"
+ },
+ {
+  "item": "tradition_hird",
+  "block": "can_pick",
+  "condition": "scope:character",
+  "expression": [
+   [
+    "government_has_flag",
+    "=",
+    "government_is_tribal"
+   ]
+  ],
+  "id": 4,
+  "stage": "选取",
+  "summary": "选取角色的政体须具有部落制标记。"
+ },
+ {
+  "item": "tradition_legalistic",
+  "block": "is_shown",
+  "condition": "scope:character.faith",
+  "expression": [
+   [
+    "OR",
+    "=",
+    [
+     [
+      "has_doctrine",
+      "=",
+      "doctrine_spiritual_head"
+     ],
+     [
+      "has_doctrine",
+      "=",
+      "doctrine_temporal_head"
+     ]
+    ]
+   ]
+  ],
+  "id": 5,
+  "stage": "显示",
+  "summary": "选取角色的信仰须有属灵或世俗领袖教义，满足一项即可。"
+ },
+ {
+  "item": "tradition_hereditary_hierarchy",
+  "block": "can_pick",
+  "condition": "scope:character",
+  "expression": [
+   [
+    "government_has_flag",
+    "=",
+    "government_is_feudal"
+   ]
+  ],
+  "id": 6,
+  "stage": "选取",
+  "summary": "选取角色的政体须具有封建制标记。"
+ },
+ {
+  "item": "tradition_female_only_inheritance",
+  "block": "is_shown",
+  "condition": "NOT",
+  "expression": [
+   [
+    "has_game_rule",
+    "=",
+    "inversed_gender_equality"
+   ]
+  ],
+  "id": 7,
+  "stage": "显示",
+  "summary": "性别平等游戏规则不能设为反转。"
+ },
+ {
+  "item": "tradition_female_only_inheritance",
+  "block": "can_pick",
+  "condition": "scope:character",
+  "expression": [
+   [
+    "primary_title",
+    "=",
+    [
+     [
+      "NOR",
+      "=",
+      [
+       [
+        "has_title_law",
+        "=",
+        "male_only_law"
+       ],
+       [
+        "has_title_law",
+        "=",
+        "male_preference_law"
+       ]
+      ]
+     ]
+    ]
+   ],
+   [
+    "NOR",
+    "=",
+    [
+     [
+      "has_realm_law",
+      "=",
+      "male_only_law"
+     ],
+     [
+      "has_realm_law",
+      "=",
+      "male_preference_law"
+     ]
+    ]
+   ]
+  ],
+  "id": 8,
+  "stage": "选取",
+  "summary": "角色的主头衔法和领地法均不能是仅男性或男性优先。"
+ },
+ {
+  "item": "tradition_male_only_inheritance",
+  "block": "is_shown",
+  "condition": "has_game_rule",
+  "expression": "inversed_gender_equality",
+  "id": 9,
+  "stage": "显示",
+  "summary": "性别平等游戏规则须设为反转。"
+ },
+ {
+  "item": "tradition_male_only_inheritance",
+  "block": "can_pick",
+  "condition": "scope:character",
+  "expression": [
+   [
+    "primary_title",
+    "=",
+    [
+     [
+      "NOR",
+      "=",
+      [
+       [
+        "has_title_law",
+        "=",
+        "female_only_law"
+       ],
+       [
+        "has_title_law",
+        "=",
+        "female_preference_law"
+       ]
+      ]
+     ]
+    ]
+   ],
+   [
+    "NOR",
+    "=",
+    [
+     [
+      "has_realm_law",
+      "=",
+      "female_only_law"
+     ],
+     [
+      "has_realm_law",
+      "=",
+      "female_preference_law"
+     ]
+    ]
+   ]
+  ],
+  "id": 10,
+  "stage": "选取",
+  "summary": "角色的主头衔法和领地法均不能是仅女性或女性优先。"
+ },
+ {
+  "item": "tradition_mountain_homes",
+  "block": "is_shown",
+  "condition": "NOR",
+  "expression": [
+   [
+    "has_cultural_tradition",
+    "=",
+    "tradition_himalayan_settlers"
+   ],
+   [
+    "has_cultural_tradition",
+    "=",
+    "tradition_mountaineer_ruralism"
+   ],
+   [
+    "has_cultural_tradition",
+    "=",
+    "tradition_tgp_mountain_island"
+   ],
+   [
+    "has_cultural_pillar",
+    "=",
+    "heritage_arabic"
+   ],
+   [
+    "has_cultural_pillar",
+    "=",
+    "heritage_berber"
+   ],
+   [
+    "has_cultural_pillar",
+    "=",
+    "heritage_tibetan"
+   ],
+   [
+    "has_cultural_pillar",
+    "=",
+    "heritage_qiangic"
+   ],
+   [
+    "has_cultural_pillar",
+    "=",
+    "heritage_west_slavic"
+   ],
+   [
+    "any_culture_county",
+    "=",
+    [
+     [
+      "title_province",
+      "=",
+      [
+       [
+        "geographical_region",
+        "=",
+        "world_himalaya"
+       ]
+      ]
+     ]
+    ]
+   ]
+  ],
+  "id": 11,
+  "stage": "显示",
+  "summary": "排除「喜马拉雅定居者」「山地农田」「八洲」，也排除阿拉伯、柏柏尔、西蕃、氐羌、西斯拉夫传承。本文化还不能有伯爵领的头衔省份在喜马拉雅地区。"
+ },
+ {
+  "item": "tradition_city_keepers",
+  "block": "can_pick",
+  "condition": "trigger_if",
+  "expression": [
+   [
+    "limit",
+    "=",
+    [
+     [
+      "OR",
+      "=",
+      [
+       [
+        "has_ep3_dlc_trigger",
+        "=",
+        "yes"
+       ],
+       [
+        "has_tgp_dlc_trigger",
+        "=",
+        "yes"
+       ]
+      ]
+     ]
+    ]
+   ],
+   [
+    "trigger_if",
+    "=",
+    [
+     [
+      "limit",
+      "=",
+      [
+       [
+        "has_gdp_dlc_trigger",
+        "=",
+        "yes"
+       ]
+      ]
+     ],
+     [
+      "custom_tooltip",
+      "=",
+      [
+       [
+        "text",
+        "=",
+        "must_be_feudal_clan_republic_or_admin"
+       ],
+       [
+        "scope:character",
+        "=",
+        [
+         [
+          "OR",
+          "=",
+          [
+           [
+            "government_has_mechanic",
+            "=",
+            "administrative"
+           ],
+           [
+            "government_has_flag",
+            "=",
+            "government_is_feudal"
+           ],
+           [
+            "government_has_flag",
+            "=",
+            "government_is_clan"
+           ],
+           [
+            "government_has_flag",
+            "=",
+            "government_is_japan_feudal"
+           ],
+           [
+            "government_has_flag",
+            "=",
+            "government_is_republic"
+           ]
+          ]
+         ]
+        ]
+       ]
+      ]
+     ]
+    ]
+   ],
+   [
+    "trigger_else",
+    "=",
+    [
+     [
+      "custom_tooltip",
+      "=",
+      [
+       [
+        "text",
+        "=",
+        "must_be_feudal_clan_or_admin"
+       ],
+       [
+        "scope:character",
+        "=",
+        [
+         [
+          "OR",
+          "=",
+          [
+           [
+            "government_has_mechanic",
+            "=",
+            "administrative"
+           ],
+           [
+            "government_has_flag",
+            "=",
+            "government_is_feudal"
+           ],
+           [
+            "government_has_flag",
+            "=",
+            "government_is_clan"
+           ],
+           [
+            "government_has_flag",
+            "=",
+            "government_is_japan_feudal"
+           ]
+          ]
+         ]
+        ]
+       ]
+      ]
+     ]
+    ]
+   ]
+  ],
+  "id": 12,
+  "stage": "选取",
+  "summary": "有「权力之路」或「天下万民」功能时，允许行政机制、封建制、氏族制或日本封建制。另有「丝绸与白银」时也允许共和制。"
+ },
+ {
+  "item": "tradition_city_keepers",
+  "block": "can_pick",
+  "condition": "trigger_else_if",
+  "expression": [
+   [
+    "limit",
+    "=",
+    [
+     [
+      "has_gdp_dlc_trigger",
+      "=",
+      "yes"
+     ]
+    ]
+   ],
+   [
+    "custom_tooltip",
+    "=",
+    [
+     [
+      "text",
+      "=",
+      "must_be_feudal_clan_or_republic"
+     ],
+     [
+      "scope:character",
+      "=",
+      [
+       [
+        "OR",
+        "=",
+        [
+         [
+          "government_has_flag",
+          "=",
+          "government_is_feudal"
+         ],
+         [
+          "government_has_flag",
+          "=",
+          "government_is_clan"
+         ],
+         [
+          "government_has_flag",
+          "=",
+          "government_is_republic"
+         ]
+        ]
+       ]
+      ]
+     ]
+    ]
+   ]
+  ],
+  "id": 13,
+  "stage": "选取",
+  "summary": "上述两项都未启用而有「丝绸与白银」时，允许封建制、氏族制或共和制。"
+ },
+ {
+  "item": "tradition_city_keepers",
+  "block": "can_pick",
+  "condition": "trigger_else",
+  "expression": [
+   [
+    "custom_tooltip",
+    "=",
+    [
+     [
+      "text",
+      "=",
+      "must_be_feudal_or_clan"
+     ],
+     [
+      "scope:character",
+      "=",
+      [
+       [
+        "OR",
+        "=",
+        [
+         [
+          "government_has_flag",
+          "=",
+          "government_is_feudal"
+         ],
+         [
+          "government_has_flag",
+          "=",
+          "government_is_clan"
+         ]
+        ]
+       ]
+      ]
+     ]
+    ]
+   ]
+  ],
+  "id": 14,
+  "stage": "选取",
+  "summary": "三项功能都未启用时，允许封建制或氏族制。"
+ },
+ {
+  "item": "tradition_maritime_mercantilism",
+  "block": "can_pick",
+  "condition": "trigger_if",
+  "expression": [
+   [
+    "limit",
+    "=",
+    [
+     [
+      "OR",
+      "=",
+      [
+       [
+        "NOT",
+        "=",
+        [
+         [
+          "exists",
+          "=",
+          "scope:replacing"
+         ]
+        ]
+       ],
+       [
+        "NOT",
+        "=",
+        [
+         [
+          "scope:replacing",
+          "=",
+          "culture_tradition:tradition_monsoon_traders"
+         ]
+        ]
+       ]
+      ]
+     ]
+    ]
+   ],
+   [
+    "NOT",
+    "=",
+    [
+     [
+      "has_cultural_tradition",
+      "=",
+      "tradition_monsoon_traders"
+     ]
+    ]
+   ]
+  ],
+  "id": 15,
+  "stage": "选取",
+  "summary": "除非正在替换掉「季风商人」，否则文化不能已有它。"
+ },
+ {
+  "item": "tradition_monastic_communities",
+  "block": "can_pick",
+  "condition": "scope:character",
+  "expression": [
+   [
+    "rite",
+    "=",
+    [
+     [
+      "rite_has_parameter",
+      "=",
+      "take_vows_active"
+     ]
+    ]
+   ]
+  ],
+  "id": 16,
+  "stage": "选取",
+  "summary": "选取角色的礼仪须启用宣誓修行的规则。"
+ },
+ {
+  "item": "tradition_byzantine_succession",
+  "block": "is_shown",
+  "condition": "OR",
+  "expression": [
+   [
+    "has_cultural_pillar",
+    "=",
+    "heritage_byzantine"
+   ],
+   [
+    "scope:character",
+    "=",
+    [
+     [
+      "is_roman_emperor_trigger",
+      "=",
+      "yes"
+     ]
+    ]
+   ]
+  ],
+  "id": 17,
+  "stage": "显示",
+  "summary": "文化有拜占庭传承，或选取角色持有拜占庭帝国、罗马帝国或东罗马帝国。"
+ },
+ {
+  "item": "tradition_byzantine_succession",
+  "block": "can_pick",
+  "condition": "scope:character",
+  "expression": [
+   [
+    "is_roman_emperor_trigger",
+    "=",
+    "yes"
+   ]
+  ],
+  "id": 18,
+  "stage": "选取",
+  "summary": "选取角色须持有拜占庭帝国、罗马帝国或东罗马帝国。"
+ },
+ {
+  "item": "tradition_lords_of_the_elephant",
+  "block": "is_shown",
+  "condition": "OR",
+  "expression": [
+   [
+    "any_culture_county",
+    "=",
+    [
+     [
+      "title_province",
+      "=",
+      [
+       [
+        "geographical_region",
+        "=",
+        "world_innovation_elephants"
+       ]
+      ]
+     ]
+    ]
+   ],
+   [
+    "has_innovation",
+    "=",
+    "innovation_elephantry"
+   ]
+  ],
+  "id": 19,
+  "stage": "显示",
+  "summary": "至少一块本文化伯爵领的头衔省份位于象兵革新区，或本文化已发现「象兵」。"
+ },
+ {
+  "item": "tradition_saharan_nomads",
+  "block": "is_shown",
+  "condition": "any_culture_county",
+  "expression": [
+   [
+    "title_province",
+    "=",
+    [
+     [
+      "geographical_region",
+      "=",
+      "custom_sahara_proper"
+     ]
+    ]
+   ]
+  ],
+  "id": 20,
+  "stage": "显示",
+  "summary": "至少一块本文化伯爵领的头衔省份位于撒哈拉指定区域。"
+ },
+ {
+  "item": "tradition_saharan_nomads",
+  "block": "can_pick",
+  "condition": "any_culture_county",
+  "expression": [
+   [
+    "title_province",
+    "=",
+    [
+     [
+      "geographical_region",
+      "=",
+      "custom_sahara_proper"
+     ]
+    ]
+   ]
+  ],
+  "id": 20,
+  "stage": "选取",
+  "summary": "至少一块本文化伯爵领的头衔省份位于撒哈拉指定区域。"
+ },
+ {
+  "item": "tradition_visigothic_codes",
+  "block": "can_pick",
+  "condition": "scope:character",
+  "expression": [
+   [
+    "has_religion",
+    "=",
+    "religion:christianity_religion"
+   ]
+  ],
+  "id": 21,
+  "stage": "选取",
+  "summary": "选取角色须信奉基督教宗教组下的信仰。"
+ },
+ {
+  "item": "tradition_himalayan_settlers",
+  "block": "is_shown",
+  "condition": "OR",
+  "expression": [
+   [
+    "has_cultural_pillar",
+    "=",
+    "heritage_tibetan"
+   ],
+   [
+    "has_cultural_pillar",
+    "=",
+    "heritage_qiangic"
+   ],
+   [
+    "any_culture_county",
+    "=",
+    [
+     [
+      "title_province",
+      "=",
+      [
+       [
+        "geographical_region",
+        "=",
+        "world_himalaya"
+       ]
+      ]
+     ]
+    ]
+   ]
+  ],
+  "id": 22,
+  "stage": "显示",
+  "summary": "有西蕃或氐羌传承，或至少一块本文化伯爵领的头衔省份在喜马拉雅地区。"
+ },
+ {
+  "item": "tradition_himalayan_settlers",
+  "block": "can_pick",
+  "condition": "OR",
+  "expression": [
+   [
+    "has_cultural_pillar",
+    "=",
+    "heritage_tibetan"
+   ],
+   [
+    "has_cultural_pillar",
+    "=",
+    "heritage_qiangic"
+   ],
+   [
+    "any_culture_county",
+    "=",
+    [
+     [
+      "title_province",
+      "=",
+      [
+       [
+        "geographical_region",
+        "=",
+        "world_himalaya"
+       ]
+      ]
+     ]
+    ]
+   ]
+  ],
+  "id": 22,
+  "stage": "选取",
+  "summary": "有西蕃或氐羌传承，或至少一块本文化伯爵领的头衔省份在喜马拉雅地区。"
+ },
+ {
+  "item": "tradition_desert_nomads",
+  "block": "is_shown",
+  "condition": "OR",
+  "expression": [
+   [
+    "culture_is_or_has_ancestor_trigger",
+    "=",
+    [
+     [
+      "CULTURE",
+      "=",
+      "culture:bedouin"
+     ]
+    ]
+   ],
+   [
+    "any_parent_culture",
+    "=",
+    [
+     [
+      "has_cultural_tradition",
+      "=",
+      "tradition_desert_nomads"
+     ]
+    ]
+   ]
+  ],
+  "id": 23,
+  "stage": "显示",
+  "summary": "本文化是贝都因或其后裔，或至少一个直接父文化拥有「沙漠旅者」。"
+ },
+ {
+  "item": "tradition_mountaineer_ruralism",
+  "block": "is_shown",
+  "condition": "NOR",
+  "expression": [
+   [
+    "has_cultural_tradition",
+    "=",
+    "tradition_himalayan_settlers"
+   ],
+   [
+    "has_cultural_tradition",
+    "=",
+    "tradition_mountain_homes"
+   ],
+   [
+    "has_cultural_tradition",
+    "=",
+    "tradition_tgp_mountain_island"
+   ],
+   [
+    "any_culture_county",
+    "=",
+    [
+     [
+      "title_province",
+      "=",
+      [
+       [
+        "geographical_region",
+        "=",
+        "world_himalaya"
+       ]
+      ]
+     ]
+    ]
+   ]
+  ],
+  "id": 24,
+  "stage": "显示",
+  "summary": "不能拥有「喜马拉雅定居者」「山地家园」「八洲」中任一项，本文化也不能有伯爵领的头衔省份位于喜马拉雅地区。"
+ },
+ {
+  "item": "tradition_nubian_warrior_queens",
+  "block": "is_shown",
+  "condition": "NOT",
+  "expression": [
+   [
+    "has_game_rule",
+    "=",
+    "inversed_gender_equality"
+   ]
+  ],
+  "id": 7,
+  "stage": "显示",
+  "summary": "性别平等游戏规则不能设为反转。"
+ },
+ {
+  "item": "tradition_nubian_warrior_kings",
+  "block": "is_shown",
+  "condition": "has_game_rule",
+  "expression": "inversed_gender_equality",
+  "id": 9,
+  "stage": "显示",
+  "summary": "性别平等游戏规则须设为反转。"
+ },
+ {
+  "item": "tradition_sacred_mountains",
+  "block": "is_shown",
+  "condition": "NOR",
+  "expression": [
+   [
+    "has_cultural_pillar",
+    "=",
+    "heritage_somalian"
+   ],
+   [
+    "has_cultural_pillar",
+    "=",
+    "heritage_east_african"
+   ],
+   [
+    "has_cultural_pillar",
+    "=",
+    "heritage_tibetan"
+   ],
+   [
+    "has_cultural_pillar",
+    "=",
+    "heritage_qiangic"
+   ],
+   [
+    "any_culture_county",
+    "=",
+    [
+     [
+      "title_province",
+      "=",
+      [
+       [
+        "geographical_region",
+        "=",
+        "world_himalaya"
+       ]
+      ]
+     ]
+    ]
+   ],
+   [
+    "has_cultural_tradition",
+    "=",
+    "tradition_himalayan_settlers"
+   ]
+  ],
+  "id": 25,
+  "stage": "显示",
+  "summary": "排除非洲之角、东非、西蕃和氐羌传承。排除「喜马拉雅定居者」，也排除有伯爵领头衔省份在喜马拉雅地区的文化。"
+ },
+ {
+  "item": "tradition_sacred_mountains",
+  "block": "is_shown",
+  "condition": "scope:character",
+  "expression": [
+   [
+    "government_has_flag",
+    "=",
+    "government_is_tribal"
+   ]
+  ],
+  "id": 4,
+  "stage": "显示",
+  "summary": "选取角色的政体须具有部落制标记。"
+ },
+ {
+  "item": "tradition_sacred_groves",
+  "block": "is_shown",
+  "condition": "scope:character",
+  "expression": [
+   [
+    "government_has_flag",
+    "=",
+    "government_is_tribal"
+   ]
+  ],
+  "id": 4,
+  "stage": "显示",
+  "summary": "选取角色的政体须具有部落制标记。"
+ },
+ {
+  "item": "tradition_sorcerous_metallurgy",
+  "block": "can_pick",
+  "condition": "scope:character.rite",
+  "expression": [
+   [
+    "NOR",
+    "=",
+    [
+     [
+      "rite_has_parameter",
+      "=",
+      "witchcraft_illegal"
+     ],
+     [
+      "rite_has_parameter",
+      "=",
+      "witchcraft_shunned"
+     ]
+    ]
+   ]
+  ],
+  "id": 26,
+  "stage": "选取",
+  "summary": "选取角色的礼仪不能把巫术列作罪行或遭到忌讳。"
+ },
+ {
+  "item": "tradition_mystical_ancestors",
+  "block": "is_shown",
+  "condition": "any_parent_culture_or_above",
+  "expression": [
+   [
+    "has_cultural_tradition",
+    "=",
+    "tradition_mystical_ancestors"
+   ]
+  ],
+  "id": 27,
+  "stage": "显示",
+  "summary": "本文化须有一个父文化或更早的祖先文化已具备「神话祖先」。"
+ },
+ {
+  "item": "tradition_spartan",
+  "block": "is_shown",
+  "condition": "NOT",
+  "expression": [
+   [
+    "scope:character",
+    "=",
+    [
+     [
+      "government_has_flag",
+      "=",
+      "government_is_tribal"
+     ]
+    ]
+   ]
+  ],
+  "id": 28,
+  "stage": "显示",
+  "summary": "选取角色的政体不能有部落制标记。"
+ },
+ {
+  "item": "tradition_music_theory",
+  "block": "is_shown",
+  "condition": "has_ep1_court_positions_dlc_trigger",
+  "expression": "yes",
+  "id": 29,
+  "stage": "显示",
+  "summary": "需要「皇家宫廷」功能。"
+ },
+ {
+  "item": "tradition_noble_adoption",
+  "block": "is_shown",
+  "condition": "NOT",
+  "expression": [
+   [
+    "has_game_rule",
+    "=",
+    "no_adoption"
+   ]
+  ],
+  "id": 30,
+  "stage": "显示",
+  "summary": "游戏规则不能禁止收养。"
+ },
+ {
+  "item": "tradition_fp3_frontier_warriors",
+  "block": "is_shown",
+  "condition": "any_culture_county",
+  "expression": [
+   [
+    "any_county_province",
+    "=",
+    [
+     [
+      "OR",
+      "=",
+      [
+       [
+        "geographical_region",
+        "=",
+        "world_transoxiana"
+       ],
+       [
+        "geographical_region",
+        "=",
+        "world_khorasan"
+       ],
+       [
+        "geographical_region",
+        "=",
+        "world_steppe_tarim"
+       ]
+      ]
+     ]
+    ]
+   ]
+  ],
+  "id": 31,
+  "stage": "显示",
+  "summary": "至少一块本文化伯爵领内有省份位于河中、呼罗珊或塔里木草原地区。"
+ },
+ {
+  "item": "tradition_fp3_jirga",
+  "block": "can_pick",
+  "condition": "scope:character",
+  "expression": [
+   [
+    "government_has_flag",
+    "=",
+    "government_is_tribal"
+   ]
+  ],
+  "id": 4,
+  "stage": "选取",
+  "summary": "选取角色的政体须具有部落制标记。"
+ },
+ {
+  "item": "tradition_ep3_indomitable_azatani",
+  "block": "can_pick",
+  "condition": "trigger_if",
+  "expression": [
+   [
+    "limit",
+    "=",
+    [
+     [
+      "OR",
+      "=",
+      [
+       [
+        "NOT",
+        "=",
+        [
+         [
+          "exists",
+          "=",
+          "scope:replacing"
+         ]
+        ]
+       ],
+       [
+        "NOT",
+        "=",
+        [
+         [
+          "scope:replacing",
+          "=",
+          "culture_tradition:tradition_horse_breeder"
+         ]
+        ]
+       ]
+      ]
+     ]
+    ]
+   ],
+   [
+    "NOT",
+    "=",
+    [
+     [
+      "has_cultural_tradition",
+      "=",
+      "tradition_horse_breeder"
+     ]
+    ]
+   ]
+  ],
+  "id": 32,
+  "stage": "选取",
+  "summary": "除非正在替换掉「育马者」，否则文化不能已有它。"
+ },
+ {
+  "item": "tradition_ep3_audacious_cadets",
+  "block": "can_pick",
+  "condition": "trigger_if",
+  "expression": [
+   [
+    "limit",
+    "=",
+    [
+     [
+      "OR",
+      "=",
+      [
+       [
+        "NOT",
+        "=",
+        [
+         [
+          "exists",
+          "=",
+          "scope:replacing"
+         ]
+        ]
+       ],
+       [
+        "NOT",
+        "=",
+        [
+         [
+          "scope:replacing",
+          "=",
+          "culture_tradition:tradition_swords_for_hire"
+         ]
+        ]
+       ]
+      ]
+     ]
+    ]
+   ],
+   [
+    "NOT",
+    "=",
+    [
+     [
+      "has_cultural_tradition",
+      "=",
+      "tradition_swords_for_hire"
+     ]
+    ]
+   ]
+  ],
+  "id": 33,
+  "stage": "选取",
+  "summary": "除非正在替换掉「雇佣兵」，否则文化不能已有它。"
+ },
+ {
+  "item": "tradition_ep3_roman_ceremonies",
+  "block": "is_shown",
+  "condition": "OR",
+  "expression": [
+   [
+    "culture_is_or_has_ancestor_trigger",
+    "=",
+    [
+     [
+      "CULTURE",
+      "=",
+      "culture:greek"
+     ]
+    ]
+   ],
+   [
+    "has_cultural_pillar",
+    "=",
+    "heritage_byzantine"
+   ],
+   [
+    "scope:character",
+    "=",
+    [
+     [
+      "is_roman_emperor_trigger",
+      "=",
+      "yes"
+     ]
+    ]
+   ]
+  ],
+  "id": 34,
+  "stage": "显示",
+  "summary": "本文化是希腊或其后裔，或具有拜占庭传承，或选取角色持有拜占庭帝国、罗马帝国或东罗马帝国。"
+ },
+ {
+  "item": "tradition_ep3_palace_politics",
+  "block": "is_shown",
+  "condition": "OR",
+  "expression": [
+   [
+    "culture_is_or_has_ancestor_trigger",
+    "=",
+    [
+     [
+      "CULTURE",
+      "=",
+      "culture:greek"
+     ]
+    ]
+   ],
+   [
+    "has_cultural_pillar",
+    "=",
+    "heritage_byzantine"
+   ],
+   [
+    "scope:character",
+    "=",
+    [
+     [
+      "is_roman_emperor_trigger",
+      "=",
+      "yes"
+     ]
+    ]
+   ]
+  ],
+  "id": 34,
+  "stage": "显示",
+  "summary": "本文化是希腊或其后裔，或具有拜占庭传承，或选取角色持有拜占庭帝国、罗马帝国或东罗马帝国。"
+ },
+ {
+  "item": "tradition_mpo_iron_cavalry",
+  "block": "is_shown",
+  "condition": "OR",
+  "expression": [
+   [
+    "has_cultural_pillar",
+    "=",
+    "heritage_mongolic"
+   ],
+   [
+    "has_cultural_pillar",
+    "=",
+    "heritage_turkic"
+   ],
+   [
+    "has_cultural_pillar",
+    "=",
+    "heritage_magyar"
+   ],
+   [
+    "scope:character",
+    "=",
+    [
+     [
+      "mpo_can_recruit_nomad_maa_trigger",
+      "=",
+      "yes"
+     ]
+    ]
+   ]
+  ],
+  "id": 35,
+  "stage": "显示",
+  "summary": "有东胡、突厥或马扎尔传承，或选取角色属于游牧政体或拥有「游牧之道」。"
+ },
+ {
+  "item": "tradition_mpo_iron_cavalry",
+  "block": "can_pick",
+  "condition": "trigger_if",
+  "expression": [
+   [
+    "limit",
+    "=",
+    [
+     [
+      "scope:character",
+      "=",
+      [
+       [
+        "government_has_flag",
+        "=",
+        "government_is_nomadic"
+       ]
+      ]
+     ]
+    ]
+   ],
+   [
+    "scope:character.domicile",
+    "?=",
+    [
+     [
+      "has_domicile_building_or_higher",
+      "=",
+      "paiza_metal_trade_yurt_01"
+     ]
+    ]
+   ]
+  ],
+  "id": 36,
+  "stage": "选取",
+  "summary": "若选取角色为游牧政体，则在其住所上检查「异域盔甲」或更高等级。原脚本使用可选的住所作用域。"
+ },
+ {
+  "item": "tradition_mpo_iron_cavalry",
+  "block": "can_pick",
+  "condition": "trigger_else",
+  "expression": [
+   [
+    "scope:character",
+    "=",
+    [
+     [
+      "has_trait",
+      "=",
+      "nomadic_philosophy"
+     ]
+    ]
+   ]
+  ],
+  "id": 37,
+  "stage": "选取",
+  "summary": "其他政体的角色须拥有「游牧之道」。"
+ },
+ {
+  "item": "tradition_mpo_wolves_of_the_deep_steppe",
+  "block": "is_shown",
+  "condition": "OR",
+  "expression": [
+   [
+    "has_cultural_pillar",
+    "=",
+    "heritage_mongolic"
+   ],
+   [
+    "has_cultural_pillar",
+    "=",
+    "heritage_turkic"
+   ],
+   [
+    "has_cultural_pillar",
+    "=",
+    "heritage_magyar"
+   ],
+   [
+    "scope:character",
+    "=",
+    [
+     [
+      "mpo_can_recruit_nomad_maa_trigger",
+      "=",
+      "yes"
+     ]
+    ]
+   ]
+  ],
+  "id": 35,
+  "stage": "显示",
+  "summary": "有东胡、突厥或马扎尔传承，或选取角色属于游牧政体或拥有「游牧之道」。"
+ },
+ {
+  "item": "tradition_mpo_wolves_of_the_deep_steppe",
+  "block": "can_pick",
+  "condition": "scope:character",
+  "expression": [
+   [
+    "government_has_flag",
+    "=",
+    "government_is_nomadic"
+   ]
+  ],
+  "id": 38,
+  "stage": "选取",
+  "summary": "选取角色的政体须有游牧制标记。"
+ },
+ {
+  "item": "tradition_devoted_horsemanship",
+  "block": "is_shown",
+  "condition": "OR",
+  "expression": [
+   [
+    "has_cultural_pillar",
+    "=",
+    "heritage_mongolic"
+   ],
+   [
+    "has_cultural_pillar",
+    "=",
+    "heritage_turkic"
+   ],
+   [
+    "has_cultural_pillar",
+    "=",
+    "heritage_magyar"
+   ],
+   [
+    "scope:character",
+    "=",
+    [
+     [
+      "mpo_can_recruit_nomad_maa_trigger",
+      "=",
+      "yes"
+     ]
+    ]
+   ]
+  ],
+  "id": 35,
+  "stage": "显示",
+  "summary": "有东胡、突厥或马扎尔传承，或选取角色属于游牧政体或拥有「游牧之道」。"
+ },
+ {
+  "item": "tradition_devoted_horsemanship",
+  "block": "can_pick",
+  "condition": "OR",
+  "expression": [
+   [
+    "has_cultural_pillar",
+    "=",
+    "heritage_mongolic"
+   ],
+   [
+    "has_cultural_pillar",
+    "=",
+    "heritage_turkic"
+   ],
+   [
+    "has_cultural_pillar",
+    "=",
+    "heritage_magyar"
+   ],
+   [
+    "scope:character",
+    "=",
+    [
+     [
+      "mpo_can_recruit_nomad_maa_trigger",
+      "=",
+      "yes"
+     ]
+    ]
+   ],
+   [
+    "scope:character",
+    "=",
+    [
+     [
+      "has_trait",
+      "=",
+      "nomadic_philosophy"
+     ]
+    ]
+   ]
+  ],
+  "id": 39,
+  "stage": "选取",
+  "summary": "有东胡、突厥或马扎尔传承，或选取角色属于游牧政体或拥有「游牧之道」。"
+ },
+ {
+  "item": "tradition_mpo_northern_tribes",
+  "block": "is_shown",
+  "condition": "any_culture_county",
+  "expression": [
+   [
+    "OR",
+    "=",
+    [
+     [
+      "has_county_modifier",
+      "=",
+      "mpo_siberian_permafrost_modifier"
+     ],
+     [
+      "has_county_modifier",
+      "=",
+      "mpo_siberian_permafrost_modifier_bad"
+     ]
+    ]
+   ]
+  ],
+  "id": 40,
+  "stage": "显示",
+  "summary": "本文化至少有一块伯爵领带有任一版本的「西伯利亚永久冻土」修正。"
+ },
+ {
+  "item": "tradition_mpo_northern_tribes",
+  "block": "can_pick",
+  "condition": "any_culture_county",
+  "expression": [
+   [
+    "percent",
+    ">=",
+    "0.2"
+   ],
+   [
+    "has_county_modifier",
+    "=",
+    "mpo_siberian_permafrost_modifier_bad"
+   ]
+  ],
+  "id": 41,
+  "stage": "选取",
+  "summary": "本文化至少 20% 的伯爵领要带有严重版「西伯利亚永久冻土」。普通版不计入这条门槛。"
+ },
+ {
+  "item": "tradition_saharan_traders",
+  "block": "is_shown",
+  "condition": "any_culture_county",
+  "expression": [
+   [
+    "title_province",
+    "=",
+    [
+     [
+      "geographical_region",
+      "=",
+      "gdp_saharan_traders_region"
+     ]
+    ]
+   ]
+  ],
+  "id": 42,
+  "stage": "显示",
+  "summary": "本文化至少有一块伯爵领的头衔省份在撒哈拉商人区域。"
+ },
+ {
+  "item": "tradition_saharan_traders",
+  "block": "can_pick",
+  "condition": "trigger_if",
+  "expression": [
+   [
+    "limit",
+    "=",
+    [
+     [
+      "OR",
+      "=",
+      [
+       [
+        "NOT",
+        "=",
+        [
+         [
+          "exists",
+          "=",
+          "scope:replacing"
+         ]
+        ]
+       ],
+       [
+        "NOR",
+        "=",
+        [
+         [
+          "scope:replacing",
+          "=",
+          "culture_tradition:tradition_caravaneers"
+         ],
+         [
+          "scope:replacing",
+          "=",
+          "culture_tradition:tradition_silk_road_traders"
+         ]
+        ]
+       ]
+      ]
+     ]
+    ]
+   ],
+   [
+    "NOR",
+    "=",
+    [
+     [
+      "has_cultural_tradition",
+      "=",
+      "tradition_caravaneers"
+     ],
+     [
+      "has_cultural_tradition",
+      "=",
+      "tradition_silk_road_traders"
+     ]
+    ]
+   ]
+  ],
+  "id": 43,
+  "stage": "选取",
+  "summary": "若未在替换「陆上商队」或「丝路商人」，则不能已有二者中任何一项。"
+ },
+ {
+  "item": "tradition_silk_road_traders",
+  "block": "is_shown",
+  "condition": "any_culture_county",
+  "expression": [
+   [
+    "title_province",
+    "=",
+    [
+     [
+      "geographical_region",
+      "=",
+      "tgp_silk_road_region"
+     ]
+    ]
+   ]
+  ],
+  "id": 44,
+  "stage": "显示",
+  "summary": "本文化至少有一块伯爵领的头衔省份在丝绸之路区域。"
+ },
+ {
+  "item": "tradition_silk_road_traders",
+  "block": "can_pick",
+  "condition": "trigger_if",
+  "expression": [
+   [
+    "limit",
+    "=",
+    [
+     [
+      "OR",
+      "=",
+      [
+       [
+        "NOT",
+        "=",
+        [
+         [
+          "exists",
+          "=",
+          "scope:replacing"
+         ]
+        ]
+       ],
+       [
+        "NOR",
+        "=",
+        [
+         [
+          "scope:replacing",
+          "=",
+          "culture_tradition:tradition_caravaneers"
+         ],
+         [
+          "scope:replacing",
+          "=",
+          "culture_tradition:tradition_saharan_traders"
+         ]
+        ]
+       ]
+      ]
+     ]
+    ]
+   ],
+   [
+    "NOR",
+    "=",
+    [
+     [
+      "has_cultural_tradition",
+      "=",
+      "tradition_caravaneers"
+     ],
+     [
+      "has_cultural_tradition",
+      "=",
+      "tradition_saharan_traders"
+     ]
+    ]
+   ]
+  ],
+  "id": 45,
+  "stage": "选取",
+  "summary": "若未在替换「陆上商队」或「撒哈拉商人」，则不能已有二者中任何一项。"
+ },
+ {
+  "item": "tradition_monsoon_traders",
+  "block": "is_shown",
+  "condition": "any_culture_county",
+  "expression": [
+   [
+    "title_province",
+    "=",
+    [
+     [
+      "geographical_region",
+      "=",
+      "gdp_monsoon_traders_region"
+     ]
+    ]
+   ]
+  ],
+  "id": 46,
+  "stage": "显示",
+  "summary": "本文化至少有一块伯爵领的头衔省份在季风商人区域。"
+ },
+ {
+  "item": "tradition_monsoon_traders",
+  "block": "can_pick",
+  "condition": "trigger_if",
+  "expression": [
+   [
+    "limit",
+    "=",
+    [
+     [
+      "OR",
+      "=",
+      [
+       [
+        "NOT",
+        "=",
+        [
+         [
+          "exists",
+          "=",
+          "scope:replacing"
+         ]
+        ]
+       ],
+       [
+        "NOT",
+        "=",
+        [
+         [
+          "scope:replacing",
+          "=",
+          "culture_tradition:tradition_maritime_mercantilism"
+         ]
+        ]
+       ]
+      ]
+     ]
+    ]
+   ],
+   [
+    "NOT",
+    "=",
+    [
+     [
+      "has_cultural_tradition",
+      "=",
+      "tradition_maritime_mercantilism"
+     ]
+    ]
+   ]
+  ],
+  "id": 47,
+  "stage": "选取",
+  "summary": "除非正在替换掉「海洋重商主义」，否则文化不能已有它。"
+ },
+ {
+  "item": "tradition_contract_warfare",
+  "block": "can_pick",
+  "condition": "scope:character",
+  "expression": [
+   [
+    "has_realm_law",
+    "=",
+    "republic_army_organization_4_merc"
+   ]
+  ],
+  "id": 48,
+  "stage": "选取",
+  "summary": "选取角色须已实施共和国军队组织法「雇佣兵部队」。"
+ },
+ {
+  "item": "tradition_tgp_bushido",
+  "block": "is_shown",
+  "condition": "culture_head",
+  "expression": [
+   [
+    "top_liege",
+    "=",
+    [
+     [
+      "has_character_flag",
+      "=",
+      "shogun_flag"
+     ]
+    ]
+   ],
+   [
+    "has_government",
+    "=",
+    "japan_feudal_government"
+   ]
+  ],
+  "id": 49,
+  "stage": "显示",
+  "summary": "文化领袖须为日本封建制，其最高领主须有将军标记。"
+ },
+ {
+  "item": "tradition_tgp_bushido",
+  "block": "can_pick",
+  "condition": "culture_head",
+  "expression": [
+   [
+    "top_liege",
+    "=",
+    [
+     [
+      "has_character_flag",
+      "=",
+      "shogun_flag"
+     ]
+    ]
+   ],
+   [
+    "has_government",
+    "=",
+    "japan_feudal_government"
+   ]
+  ],
+  "id": 49,
+  "stage": "选取",
+  "summary": "文化领袖须为日本封建制，其最高领主须有将军标记。"
+ },
+ {
+  "item": "tradition_tgp_imperial_peace",
+  "block": "is_shown",
+  "condition": "culture_head",
+  "expression": [
+   [
+    "government_is_japanese_trigger",
+    "=",
+    "yes"
+   ]
+  ],
+  "id": 50,
+  "stage": "显示",
+  "summary": "文化领袖须为日本行政制或日本封建制。"
+ },
+ {
+  "item": "tradition_tgp_warrior_monks",
+  "block": "is_shown",
+  "condition": "culture_head",
+  "expression": [
+   [
+    "faith",
+    "=",
+    [
+     [
+      "has_doctrine",
+      "=",
+      "special_doctrine_immaterial_harmony"
+     ]
+    ]
+   ],
+   [
+    "has_religion",
+    "=",
+    "religion:buddhism_religion"
+   ]
+  ],
+  "id": 51,
+  "stage": "显示",
+  "summary": "文化领袖须信奉佛教，且其信仰具有「法界圆融」。"
+ },
+ {
+  "item": "tradition_tgp_ephemeral_grace",
+  "block": "is_shown",
+  "condition": "culture_head",
+  "expression": [
+   [
+    "OR",
+    "=",
+    [
+     [
+      "faith",
+      "=",
+      [
+       [
+        "has_doctrine",
+        "=",
+        "special_doctrine_immaterial_harmony"
+       ]
+      ]
+     ],
+     [
+      "has_religion",
+      "=",
+      "religion:shintoism_religion"
+     ]
+    ]
+   ]
+  ],
+  "id": 52,
+  "stage": "显示",
+  "summary": "文化领袖的信仰具有「法界圆融」，或领袖信奉神道教。"
+ },
+ {
+  "item": "tradition_cultural_primacy",
+  "block": "is_shown",
+  "condition": "scope:character",
+  "expression": [
+   [
+    "OR",
+    "=",
+    [
+     [
+      "culture",
+      "=",
+      [
+       [
+        "has_cultural_pillar",
+        "=",
+        "heritage_chinese"
+       ]
+      ]
+     ],
+     [
+      "has_title",
+      "=",
+      "title:h_china"
+     ]
+    ]
+   ]
+  ],
+  "id": 53,
+  "stage": "显示",
+  "summary": "选取角色的文化有中华传承，或该角色持有「中华」头衔。"
+ },
+ {
+  "item": "tradition_maritime_way_of_life",
+  "block": "is_shown",
+  "condition": "OR",
+  "expression": [
+   [
+    "has_cultural_pillar",
+    "=",
+    "heritage_austronesian"
+   ],
+   [
+    "scope:character",
+    "=",
+    [
+     [
+      "any_sub_realm_county",
+      "=",
+      [
+       [
+        "culture",
+        "=",
+        [
+         [
+          "has_cultural_pillar",
+          "=",
+          "heritage_austronesian"
+         ]
+        ]
+       ]
+      ]
+     ]
+    ]
+   ]
+  ],
+  "id": 54,
+  "stage": "显示",
+  "summary": "本文化有南岛传承，或选取角色的领国内有伯爵领的文化具备该传承。"
+ },
+ {
+  "item": "tradition_tgp_hydraulic_builders",
+  "block": "is_shown",
+  "condition": "scope:character",
+  "expression": [
+   [
+    "government_has_flag",
+    "=",
+    "government_is_mandala"
+   ]
+  ],
+  "id": 55,
+  "stage": "显示",
+  "summary": "选取角色的政体须有曼荼罗制标记。"
+ },
+ {
+  "item": "tradition_tgp_hydraulic_builders",
+  "block": "is_shown",
+  "condition": "OR",
+  "expression": [
+   [
+    "has_cultural_pillar",
+    "=",
+    "heritage_mon_khmer"
+   ],
+   [
+    "scope:character",
+    "=",
+    [
+     [
+      "any_sub_realm_county",
+      "=",
+      [
+       [
+        "culture",
+        "=",
+        [
+         [
+          "has_cultural_pillar",
+          "=",
+          "heritage_mon_khmer"
+         ]
+        ]
+       ]
+      ]
+     ]
+    ]
+   ]
+  ],
+  "id": 56,
+  "stage": "显示",
+  "summary": "本文化有孟－吉蔑传承，或选取角色的领国内有伯爵领的文化具备该传承。"
+ },
+ {
+  "item": "tradition_tgp_hydraulic_builders",
+  "block": "can_pick",
+  "condition": "scope:character",
+  "expression": [
+   [
+    "government_has_flag",
+    "=",
+    "government_is_mandala"
+   ]
+  ],
+  "id": 55,
+  "stage": "选取",
+  "summary": "选取角色的政体须有曼荼罗制标记。"
+ },
+ {
+  "item": "tradition_tgp_fortified_strongholds",
+  "block": "is_shown",
+  "condition": "scope:character",
+  "expression": [
+   [
+    "government_has_flag",
+    "=",
+    "government_is_mandala"
+   ]
+  ],
+  "id": 55,
+  "stage": "显示",
+  "summary": "选取角色的政体须有曼荼罗制标记。"
+ },
+ {
+  "item": "tradition_tgp_fortified_strongholds",
+  "block": "is_shown",
+  "condition": "OR",
+  "expression": [
+   [
+    "has_cultural_pillar",
+    "=",
+    "heritage_tai"
+   ],
+   [
+    "has_cultural_pillar",
+    "=",
+    "heritage_burman"
+   ],
+   [
+    "scope:character",
+    "=",
+    [
+     [
+      "any_sub_realm_county",
+      "=",
+      [
+       [
+        "culture",
+        "=",
+        [
+         [
+          "OR",
+          "=",
+          [
+           [
+            "has_cultural_pillar",
+            "=",
+            "heritage_tai"
+           ],
+           [
+            "has_cultural_pillar",
+            "=",
+            "heritage_burman"
+           ]
+          ]
+         ]
+        ]
+       ]
+      ]
+     ]
+    ]
+   ]
+  ],
+  "id": 57,
+  "stage": "显示",
+  "summary": "本文化具有泰或缅甸传承，或选取角色领国内有伯爵领的文化具备其中之一。"
+ },
+ {
+  "item": "tradition_tgp_religious_hospitality",
+  "block": "is_shown",
+  "condition": "scope:character",
+  "expression": [
+   [
+    "government_has_flag",
+    "=",
+    "government_is_mandala"
+   ]
+  ],
+  "id": 55,
+  "stage": "显示",
+  "summary": "选取角色的政体须有曼荼罗制标记。"
+ },
+ {
+  "item": "tradition_tgp_esoteric_power",
+  "block": "is_shown",
+  "condition": "scope:character",
+  "expression": [
+   [
+    "government_has_flag",
+    "=",
+    "government_is_mandala"
+   ]
+  ],
+  "id": 55,
+  "stage": "显示",
+  "summary": "选取角色的政体须有曼荼罗制标记。"
+ },
+ {
+  "item": "tradition_tgp_esoteric_power",
+  "block": "is_shown",
+  "condition": "OR",
+  "expression": [
+   [
+    "has_cultural_pillar",
+    "=",
+    "heritage_austronesian"
+   ],
+   [
+    "scope:character",
+    "=",
+    [
+     [
+      "any_sub_realm_county",
+      "=",
+      [
+       [
+        "culture",
+        "=",
+        [
+         [
+          "has_cultural_pillar",
+          "=",
+          "heritage_austronesian"
+         ]
+        ]
+       ]
+      ]
+     ]
+    ]
+   ]
+  ],
+  "id": 54,
+  "stage": "显示",
+  "summary": "本文化有南岛传承，或选取角色的领国内有伯爵领的文化具备该传承。"
+ },
+ {
+  "item": "tradition_tgp_barangay_confederations",
+  "block": "is_shown",
+  "condition": "scope:character",
+  "expression": [
+   [
+    "government_has_flag",
+    "=",
+    "government_is_tribal"
+   ]
+  ],
+  "id": 4,
+  "stage": "显示",
+  "summary": "选取角色的政体须具有部落制标记。"
+ },
+ {
+  "item": "tradition_tgp_barangay_confederations",
+  "block": "is_shown",
+  "condition": "OR",
+  "expression": [
+   [
+    "has_cultural_pillar",
+    "=",
+    "heritage_austronesian"
+   ],
+   [
+    "scope:character",
+    "=",
+    [
+     [
+      "any_sub_realm_county",
+      "=",
+      [
+       [
+        "culture",
+        "=",
+        [
+         [
+          "has_cultural_pillar",
+          "=",
+          "heritage_austronesian"
+         ]
+        ]
+       ]
+      ]
+     ]
+    ]
+   ]
+  ],
+  "id": 54,
+  "stage": "显示",
+  "summary": "本文化有南岛传承，或选取角色的领国内有伯爵领的文化具备该传承。"
+ },
+ {
+  "item": "tradition_tgp_mountain_island",
+  "block": "is_shown",
+  "condition": "NOR",
+  "expression": [
+   [
+    "has_cultural_tradition",
+    "=",
+    "tradition_himalayan_settlers"
+   ],
+   [
+    "has_cultural_tradition",
+    "=",
+    "tradition_mountaineer_ruralism"
+   ],
+   [
+    "has_cultural_tradition",
+    "=",
+    "tradition_mountain_homes"
+   ],
+   [
+    "has_cultural_pillar",
+    "=",
+    "heritage_arabic"
+   ],
+   [
+    "has_cultural_pillar",
+    "=",
+    "heritage_berber"
+   ],
+   [
+    "has_cultural_pillar",
+    "=",
+    "heritage_tibetan"
+   ],
+   [
+    "has_cultural_pillar",
+    "=",
+    "heritage_qiangic"
+   ],
+   [
+    "has_cultural_pillar",
+    "=",
+    "heritage_west_slavic"
+   ],
+   [
+    "any_culture_county",
+    "=",
+    [
+     [
+      "title_province",
+      "=",
+      [
+       [
+        "geographical_region",
+        "=",
+        "world_himalaya"
+       ]
+      ]
+     ]
+    ]
+   ]
+  ],
+  "id": 58,
+  "stage": "显示",
+  "summary": "排除「喜马拉雅定居者」「山地农田」「山地家园」，也排除阿拉伯、柏柏尔、西蕃、氐羌、西斯拉夫传承。本文化还不能有伯爵领的头衔省份在喜马拉雅地区。"
+ },
+ {
+  "item": "tradition_tgp_mountain_island",
+  "block": "is_shown",
+  "condition": "any_culture_county",
+  "expression": [
+   [
+    "title_province",
+    "=",
+    [
+     [
+      "geographical_region",
+      "=",
+      "world_asia_japan"
+     ]
+    ]
+   ]
+  ],
+  "id": 59,
+  "stage": "显示",
+  "summary": "至少一块本文化伯爵领的头衔省份须位于日本区域。"
+ },
+ {
+  "item": "tradition_stratified_society",
+  "block": "is_shown",
+  "condition": "culture_head",
+  "expression": [
+   [
+    "government_allows",
+    "=",
+    "merit"
+   ]
+  ],
+  "id": 60,
+  "stage": "显示",
+  "summary": "文化领袖的政体须允许使用功绩机制。"
+ },
+ {
+  "item": "tradition_tgp_court_machinations",
+  "block": "is_shown",
+  "condition": "scope:character",
+  "expression": [
+   [
+    "has_title",
+    "=",
+    "title:h_china"
+   ]
+  ],
+  "id": 61,
+  "stage": "显示",
+  "summary": "选取角色须持有「中华」头衔。"
+ },
+ {
+  "item": "tradition_scholar_officials",
+  "block": "is_shown",
+  "condition": "scope:character",
+  "expression": [
+   [
+    "OR",
+    "=",
+    [
+     [
+      "culture",
+      "=",
+      [
+       [
+        "has_cultural_pillar",
+        "=",
+        "heritage_chinese"
+       ]
+      ]
+     ],
+     [
+      "has_trait",
+      "=",
+      "confucian_education"
+     ],
+     [
+      "government_has_flag",
+      "=",
+      "government_has_merit"
+     ],
+     [
+      "has_title",
+      "=",
+      "title:h_china"
+     ]
+    ]
+   ]
+  ],
+  "id": 62,
+  "stage": "显示",
+  "summary": "选取角色满足一项即可。其文化具有中华传承，或本人具备儒家教育特质，或政体有功绩标记，或持有「中华」头衔。"
+ },
+ {
+  "item": "tradition_sinophilic",
+  "block": "is_shown",
+  "condition": "culture:han.culture_head",
+  "expression": [
+   [
+    "in_diplomatic_range",
+    "=",
+    "scope:character"
+   ]
+  ],
+  "id": 63,
+  "stage": "显示",
+  "summary": "汉文化的文化领袖与选取角色须在外交范围内。"
+ },
+ {
+  "item": "tradition_tgp_japanese_houses",
+  "block": "is_shown",
+  "condition": "NOT",
+  "expression": [
+   [
+    "has_game_rule",
+    "=",
+    "no_adoption"
+   ]
+  ],
+  "id": 30,
+  "stage": "显示",
+  "summary": "游戏规则不能禁止收养。"
+ },
+ {
+  "item": "tradition_tgp_japanese_houses",
+  "block": "is_shown",
+  "condition": "culture_head",
+  "expression": [
+   [
+    "faith",
+    "=",
+    [
+     [
+      "has_doctrine",
+      "=",
+      "special_doctrine_immaterial_harmony"
+     ]
+    ]
+   ]
+  ],
+  "id": 64,
+  "stage": "显示",
+  "summary": "文化领袖的信仰须具有「法界圆融」。"
+ },
+ {
+  "item": "tradition_cultivation",
+  "block": "is_shown",
+  "condition": "scope:character",
+  "expression": [
+   [
+    "OR",
+    "=",
+    [
+     [
+      "culture",
+      "=",
+      [
+       [
+        "has_cultural_pillar",
+        "=",
+        "heritage_chinese"
+       ]
+      ]
+     ],
+     [
+      "has_trait",
+      "=",
+      "confucian_education"
+     ],
+     [
+      "government_has_flag",
+      "=",
+      "government_has_merit"
+     ],
+     [
+      "has_title",
+      "=",
+      "title:h_china"
+     ]
+    ]
+   ]
+  ],
+  "id": 62,
+  "stage": "显示",
+  "summary": "选取角色满足一项即可。其文化具有中华传承，或本人具备儒家教育特质，或政体有功绩标记，或持有「中华」头衔。"
+ },
+ {
+  "item": "tradition_intensive_farming",
+  "block": "is_shown",
+  "condition": "OR",
+  "expression": [
+   [
+    "has_cultural_pillar",
+    "=",
+    "heritage_chinese"
+   ],
+   [
+    "any_parent_culture_or_above",
+    "=",
+    [
+     [
+      "has_cultural_pillar",
+      "=",
+      "heritage_chinese"
+     ]
+    ]
+   ]
+  ],
+  "id": 65,
+  "stage": "显示",
+  "summary": "本文化或其任一祖先文化须具有中华传承。"
+ },
+ {
+  "item": "innovation_legionnaires",
+  "block": "potential",
+  "condition": "OR",
+  "expression": [
+   [
+    "this",
+    "=",
+    "culture:roman"
+   ],
+   [
+    "culture_head",
+    "?=",
+    [
+     [
+      "is_roman_emperor_primary_title_excluding_byzantium_trigger",
+      "=",
+      "yes"
+     ]
+    ]
+   ]
+  ],
+  "id": 66,
+  "stage": "进入研究候选",
+  "summary": "本文化为罗马文化，或文化领袖的主头衔是罗马帝国、东罗马帝国或罗马共和国。仅持有拜占庭帝国不满足后一项。"
+ },
+ {
+  "item": "innovation_desert_tactics",
+  "block": "potential",
+  "condition": "this",
+  "expression": [
+   [
+    "has_innovation",
+    "=",
+    "innovation_desert_tactics"
+   ]
+  ],
+  "id": 67,
+  "stage": "进入研究候选",
+  "summary": "普通研究候选检查本文化是否已经拥有这项革新。仅凭此处无法推导首次获得途径，另查历史或脚本授予。"
+ },
+ {
+  "item": "innovation_repeating_crossbow",
+  "block": "potential",
+  "condition": "trigger_if",
+  "expression": [
+   [
+    "limit",
+    "=",
+    [
+     [
+      "has_dlc",
+      "=",
+      "All Under Heaven"
+     ]
+    ]
+   ],
+   [
+    "OR",
+    "=",
+    [
+     [
+      "this",
+      "=",
+      "culture:tangut"
+     ],
+     [
+      "has_cultural_parameter",
+      "=",
+      "unlock_shenbigong_innovation"
+     ]
+    ]
+   ]
+  ],
+  "id": 68,
+  "stage": "进入研究候选",
+  "summary": "启用「天下万民」时，限党项文化或具备「兵法」传统所赋解锁参数的文化。"
+ },
+ {
+  "item": "innovation_repeating_crossbow",
+  "block": "potential",
+  "condition": "trigger_else",
+  "expression": [
+   [
+    "OR",
+    "=",
+    [
+     [
+      "has_cultural_pillar",
+      "=",
+      "heritage_chinese"
+     ],
+     [
+      "this",
+      "=",
+      "culture:tangut"
+     ]
+    ]
+   ]
+  ],
+  "id": 69,
+  "stage": "进入研究候选",
+  "summary": "未启用「天下万民」时，限中华传承或党项文化。"
+ },
+ {
+  "item": "innovation_pole_vault",
+  "block": "potential",
+  "condition": "OR",
+  "expression": [
+   [
+    "this",
+    "=",
+    "culture:guanches"
+   ],
+   [
+    "any_parent_culture_or_above",
+    "=",
+    [
+     [
+      "this",
+      "=",
+      "culture:guanches"
+     ]
+    ]
+   ]
+  ],
+  "id": 70,
+  "stage": "进入研究候选",
+  "summary": "本文化是关切文化，或其祖先文化中包括关切。"
+ },
+ {
+  "item": "innovation_french_peerage",
+  "block": "can_progress",
+  "condition": "custom_description",
+  "expression": [
+   [
+    "text",
+    "=",
+    "innovation_unlocked_by_decision_trigger"
+   ],
+   [
+    "is_target_in_global_variable_list",
+    "=",
+    [
+     [
+      "name",
+      "=",
+      "unavailable_unique_decisions"
+     ],
+     [
+      "target",
+      "=",
+      "flag:flag_promoted_gothic_innovations"
+     ]
+    ]
+   ]
+  ],
+  "id": 71,
+  "stage": "开始研究传播",
+  "summary": "须已有「鼓励哥特式建筑」决议写入的全局标记。还需要满足地域门槛。决议的全局触发记录不要求每个查看者都亲自执行一遍。"
+ },
+ {
+  "item": "innovation_varangian_adventurers",
+  "block": "potential",
+  "condition": "OR",
+  "expression": [
+   [
+    "has_innovation",
+    "=",
+    "innovation_varangian_adventurers"
+   ],
+   [
+    "has_cultural_pillar",
+    "=",
+    "heritage_north_germanic"
+   ],
+   [
+    "this",
+    "=",
+    "culture:norman"
+   ],
+   [
+    "any_parent_culture_or_above",
+    "=",
+    [
+     [
+      "this",
+      "=",
+      "culture:norse"
+     ]
+    ]
+   ],
+   [
+    "this",
+    "=",
+    "culture:estonian"
+   ],
+   [
+    "any_parent_culture_or_above",
+    "=",
+    [
+     [
+      "this",
+      "=",
+      "culture:estonian"
+     ]
+    ]
+   ]
+  ],
+  "id": 72,
+  "stage": "进入研究候选",
+  "summary": "任一即可。已拥有本革新、北日耳曼传承、诺曼文化、祖先为诺斯文化、爱沙尼亚文化或其后裔。仍须遵守扩展与时代限制。"
+ },
+ {
+  "item": "innovation_varangian_adventurers",
+  "block": "potential",
+  "condition": "NOT",
+  "expression": [
+   [
+    "has_cultural_era_or_later",
+    "=",
+    "culture_era_early_medieval"
+   ]
+  ],
+  "id": 73,
+  "stage": "进入研究候选",
+  "summary": "尚未达到中世纪早期或更晚时代。"
+ },
+ {
+  "item": "innovation_champa_rice",
+  "block": "potential",
+  "condition": "OR",
+  "expression": [
+   [
+    "silk_road_innovation_trigger",
+    "=",
+    [
+     [
+      "INNOVATION",
+      "=",
+      "champa_rice"
+     ]
+    ]
+   ],
+   [
+    "culture:cham",
+    "?=",
+    "this"
+   ]
+  ],
+  "id": 74,
+  "stage": "进入研究候选",
+  "summary": "占文化直接满足此分支。其他文化需要「天下万民」或「丝绸与白银」，并符合丝路分支之一。中华传承、丝路解锁列表已有本项，或汉文化或中华头衔持有者文化已发现且本文化另满足慕华参数（有天下万民）或扶余、三韩、越传承之一（无天下万民）。"
+ },
+ {
+  "item": "heritage_israelite",
+  "block": "is_shown",
+  "condition": "OR",
+  "expression": [
+   [
+    "heritage_is_shown_trigger",
+    "=",
+    [
+     [
+      "HERITAGE",
+      "=",
+      "heritage_israelite"
+     ]
+    ]
+   ],
+   [
+    "AND",
+    "=",
+    [
+     [
+      "scope:character.culture",
+      "=",
+      [
+       [
+        "has_cultural_pillar",
+        "=",
+        "heritage_east_african"
+       ]
+      ]
+     ],
+     [
+      "scope:character.religion",
+      "=",
+      "religion:judaism_religion"
+     ]
+    ]
+   ]
+  ],
+  "id": 75,
+  "stage": "显示",
+  "summary": "选取角色的当前或传奇文化已有以色列传承，或其当前文化具有东非传承且角色信奉犹太教。"
+ },
+ {
+  "item": "martial_custom_male_only",
+  "block": "can_pick",
+  "condition": "trigger_if",
+  "expression": [
+   [
+    "limit",
+    "=",
+    [
+     [
+      "has_game_rule",
+      "=",
+      "default_gender_equality"
+     ]
+    ]
+   ],
+   [
+    "always",
+    "=",
+    "yes"
+   ]
+  ],
+  "id": 76,
+  "stage": "选取",
+  "summary": "性别平等规则为默认时此项直接通过。完全平等时，领地法须为仅男性、男性优先或平等。反转时限仅男性或男性优先。"
+ },
+ {
+  "item": "martial_custom_female_only",
+  "block": "can_pick",
+  "condition": "trigger_if",
+  "expression": [
+   [
+    "limit",
+    "=",
+    [
+     [
+      "has_game_rule",
+      "=",
+      "inversed_gender_equality"
+     ]
+    ]
+   ],
+   [
+    "always",
+    "=",
+    "yes"
+   ]
+  ],
+  "id": 77,
+  "stage": "选取",
+  "summary": "性别平等规则为反转时此项直接通过。默认时领地法只能是仅女性。完全平等时，领地法须为仅女性、女性优先或平等。"
+ }
+]

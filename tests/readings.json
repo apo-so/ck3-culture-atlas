@@ -1,0 +1,3908 @@
+{
+ "tradition_hill_dwellers": [
+  {
+   "tag": "地形门槛",
+   "visible": [
+    "选取",
+    "至少一个",
+    "丘陵"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "没有任何伯爵领"
+   ]
+  },
+  {
+   "tag": "建筑联动",
+   "visible": [
+    "丘陵上的村庄区",
+    "附属槽",
+    "防御方优势",
+    "驻扎兵士控制力",
+    "各级总加成",
+    "I+1+2+1",
+    "II+1+4+1",
+    "III+1+6+1",
+    "IV+1+8+1"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": []
+  },
+  {
+   "tag": "确立费用",
+   "visible": [
+    "探索文化折扣",
+    "议员学识 × 2%",
+    "最高 50%",
+    "30%",
+    "2000 威望",
+    "3000",
+    "×0.5",
+    "×1.5"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": []
+  },
+  {
+   "tag": "狩猎联动",
+   "visible": [
+    "狩猎成功率",
+    "主办者的文化",
+    "文化加值 +5",
+    "10% 至 80%",
+    "丘陵"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": []
+  }
+ ],
+ "innovation_stem_duchies": [
+  {
+   "tag": "地域革新",
+   "visible": [
+    "西德意志",
+    "地区占比 ≥ 10%",
+    "文化占比 ≥ 40%",
+    "任意一项",
+    "当地本文化数",
+    "该地区总数",
+    "本文化总数"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": []
+  }
+ ],
+ "tradition_mpo_northern_tribes": [
+  {
+   "tag": "占位条件",
+   "visible": [
+    "本文化至少有一块伯爵领带有任一版本的「西伯利亚永久冻土」修正。",
+    "本文化至少 20% 的伯爵领要带有严重版「西伯利亚永久冻土」。普通版不计入这条门槛。"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "另有动态要求",
+    "见原版脚本"
+   ]
+  }
+ ],
+ "tradition_silk_road_traders": [
+  {
+   "tag": "占位条件",
+   "visible": [
+    "本文化至少有一块伯爵领的头衔省份在丝绸之路区域。",
+    "若未在替换「陆上商队」或「撒哈拉商人」，则不能已有二者中任何一项。"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "另有动态要求",
+    "见原版脚本"
+   ]
+  },
+  {
+   "tag": "贸易专长",
+   "visible": [
+    "奢侈物品类贸易专长增加",
+    "纺织原料类贸易专长增加"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "奢侈物品类经验获取",
+    "纺织原料类经验获取"
+   ]
+  }
+ ],
+ "tradition_jungle_dwellers": [
+  {
+   "tag": "地形门槛",
+   "visible": [
+    "选取",
+    "至少一个",
+    "丛林"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "没有任何伯爵领"
+   ]
+  },
+  {
+   "tag": "狩猎联动",
+   "visible": [
+    "狩猎成功率",
+    "主办者的文化",
+    "文化加值 +5",
+    "10% 至 80%",
+    "丛林"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": []
+  }
+ ],
+ "heritage_arabic": [
+  {
+   "tag": "建筑联动",
+   "visible": [
+    "建筑供货",
+    "单份",
+    "每份",
+    "上限",
+    "未写明重复次数"
+   ],
+   "expand": [
+    "城堡 I",
+    "城市 I",
+    "熏香",
+    "建筑持有者 · 威望",
+    "民众好感",
+    "宗教税",
+    "海事税"
+   ],
+   "hover": [],
+   "reject": []
+  },
+  {
+   "tag": "建筑链名称",
+   "visible": [
+    "曼荼罗寺庙群"
+   ],
+   "expand": [
+    "曼荼罗寺庙群 I"
+   ],
+   "hover": [],
+   "reject": [
+    "华饰主殿拥有"
+   ]
+  }
+ ],
+ "innovation_french_peerage": [
+  {
+   "tag": "占位条件",
+   "visible": [
+    "须已有「鼓励哥特式建筑」决议写入的全局标记。还需要满足地域门槛。决议的全局触发记录不要求每个查看者都亲自执行一遍。"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "另有动态要求",
+    "见原版脚本"
+   ]
+  },
+  {
+   "tag": "地域革新",
+   "visible": [
+    "法兰克",
+    "地区占比 ≥ 10%",
+    "文化占比 ≥ 40%",
+    "任意一项",
+    "当地本文化数",
+    "该地区总数",
+    "本文化总数"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": []
+  }
+ ],
+ "head_determination_herd": [
+  {
+   "tag": "文化领袖",
+   "visible": [
+    "整个领国",
+    "同文化伯爵领",
+    "牧群最大者",
+    "头衔等级",
+    "军事实力"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": []
+  }
+ ],
+ "tradition_longbow_competitions": [
+  {
+   "tag": "生活方式联动",
+   "visible": [
+    "战术大师",
+    "角色已解锁",
+    "未触发",
+    "弓手",
+    "伤害 +10%",
+    "掩护 +10%"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": []
+  }
+ ],
+ "head_determination_domain": [
+  {
+   "tag": "文化领袖",
+   "visible": [
+    "整个领国",
+    "同文化伯爵领",
+    "牧群最大者",
+    "头衔等级",
+    "军事实力"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": []
+  }
+ ],
+ "heritage_akan": [
+  {
+   "tag": "建筑链名称",
+   "visible": [
+    "曼荼罗寺庙群"
+   ],
+   "expand": [
+    "曼荼罗寺庙群 I"
+   ],
+   "hover": [],
+   "reject": [
+    "华饰主殿拥有"
+   ]
+  }
+ ],
+ "heritage_austronesian": [
+  {
+   "tag": "建筑链名称",
+   "visible": [
+    "曼荼罗寺庙群"
+   ],
+   "expand": [
+    "曼荼罗寺庙群 I"
+   ],
+   "hover": [],
+   "reject": [
+    "华饰主殿拥有"
+   ]
+  }
+ ],
+ "heritage_baltic": [
+  {
+   "tag": "建筑链名称",
+   "visible": [
+    "曼荼罗寺庙群"
+   ],
+   "expand": [
+    "曼荼罗寺庙群 I"
+   ],
+   "hover": [],
+   "reject": [
+    "华饰主殿拥有"
+   ]
+  }
+ ],
+ "heritage_balto_finnic": [
+  {
+   "tag": "建筑链名称",
+   "visible": [
+    "曼荼罗寺庙群"
+   ],
+   "expand": [
+    "曼荼罗寺庙群 I"
+   ],
+   "hover": [],
+   "reject": [
+    "华饰主殿拥有"
+   ]
+  }
+ ],
+ "heritage_berber": [
+  {
+   "tag": "建筑链名称",
+   "visible": [
+    "曼荼罗寺庙群"
+   ],
+   "expand": [
+    "曼荼罗寺庙群 I"
+   ],
+   "hover": [],
+   "reject": [
+    "华饰主殿拥有"
+   ]
+  }
+ ],
+ "heritage_brythonic": [
+  {
+   "tag": "建筑链名称",
+   "visible": [
+    "曼荼罗寺庙群"
+   ],
+   "expand": [
+    "曼荼罗寺庙群 I"
+   ],
+   "hover": [],
+   "reject": [
+    "华饰主殿拥有"
+   ]
+  }
+ ],
+ "heritage_burman": [
+  {
+   "tag": "建筑链名称",
+   "visible": [
+    "曼荼罗寺庙群"
+   ],
+   "expand": [
+    "曼荼罗寺庙群 I"
+   ],
+   "hover": [],
+   "reject": [
+    "华饰主殿拥有"
+   ]
+  }
+ ],
+ "heritage_byzantine": [
+  {
+   "tag": "建筑链名称",
+   "visible": [
+    "曼荼罗寺庙群"
+   ],
+   "expand": [
+    "曼荼罗寺庙群 I"
+   ],
+   "hover": [],
+   "reject": [
+    "华饰主殿拥有"
+   ]
+  }
+ ],
+ "heritage_central_african": [
+  {
+   "tag": "建筑链名称",
+   "visible": [
+    "曼荼罗寺庙群"
+   ],
+   "expand": [
+    "曼荼罗寺庙群 I"
+   ],
+   "hover": [],
+   "reject": [
+    "华饰主殿拥有"
+   ]
+  }
+ ],
+ "heritage_central_germanic": [
+  {
+   "tag": "建筑链名称",
+   "visible": [
+    "曼荼罗寺庙群"
+   ],
+   "expand": [
+    "曼荼罗寺庙群 I"
+   ],
+   "hover": [],
+   "reject": [
+    "华饰主殿拥有"
+   ]
+  }
+ ],
+ "heritage_chinese": [
+  {
+   "tag": "建筑链名称",
+   "visible": [
+    "曼荼罗寺庙群"
+   ],
+   "expand": [
+    "曼荼罗寺庙群 I"
+   ],
+   "hover": [],
+   "reject": [
+    "华饰主殿拥有"
+   ]
+  }
+ ],
+ "heritage_korean": [
+  {
+   "tag": "建筑链名称",
+   "visible": [
+    "曼荼罗寺庙群"
+   ],
+   "expand": [
+    "曼荼罗寺庙群 I"
+   ],
+   "hover": [],
+   "reject": [
+    "华饰主殿拥有"
+   ]
+  }
+ ],
+ "heritage_buyeo": [
+  {
+   "tag": "建筑链名称",
+   "visible": [
+    "曼荼罗寺庙群"
+   ],
+   "expand": [
+    "曼荼罗寺庙群 I"
+   ],
+   "hover": [],
+   "reject": [
+    "华饰主殿拥有"
+   ]
+  }
+ ],
+ "heritage_tai": [
+  {
+   "tag": "建筑链名称",
+   "visible": [
+    "曼荼罗寺庙群"
+   ],
+   "expand": [
+    "曼荼罗寺庙群 I"
+   ],
+   "hover": [],
+   "reject": [
+    "华饰主殿拥有"
+   ]
+  }
+ ],
+ "heritage_hmongic": [
+  {
+   "tag": "建筑链名称",
+   "visible": [
+    "曼荼罗寺庙群"
+   ],
+   "expand": [
+    "曼荼罗寺庙群 I"
+   ],
+   "hover": [],
+   "reject": [
+    "华饰主殿拥有"
+   ]
+  }
+ ],
+ "heritage_dravidian": [
+  {
+   "tag": "建筑链名称",
+   "visible": [
+    "曼荼罗寺庙群"
+   ],
+   "expand": [
+    "曼荼罗寺庙群 I"
+   ],
+   "hover": [],
+   "reject": [
+    "华饰主殿拥有"
+   ]
+  }
+ ],
+ "heritage_east_african": [
+  {
+   "tag": "建筑链名称",
+   "visible": [
+    "曼荼罗寺庙群"
+   ],
+   "expand": [
+    "曼荼罗寺庙群 I"
+   ],
+   "hover": [],
+   "reject": [
+    "华饰主殿拥有"
+   ]
+  }
+ ],
+ "heritage_east_slavic": [
+  {
+   "tag": "建筑链名称",
+   "visible": [
+    "曼荼罗寺庙群"
+   ],
+   "expand": [
+    "曼荼罗寺庙群 I"
+   ],
+   "hover": [],
+   "reject": [
+    "华饰主殿拥有"
+   ]
+  }
+ ],
+ "heritage_frankish": [
+  {
+   "tag": "建筑链名称",
+   "visible": [
+    "曼荼罗寺庙群"
+   ],
+   "expand": [
+    "曼荼罗寺庙群 I"
+   ],
+   "hover": [],
+   "reject": [
+    "华饰主殿拥有"
+   ]
+  }
+ ],
+ "heritage_goidelic": [
+  {
+   "tag": "建筑链名称",
+   "visible": [
+    "曼荼罗寺庙群"
+   ],
+   "expand": [
+    "曼荼罗寺庙群 I"
+   ],
+   "hover": [],
+   "reject": [
+    "华饰主殿拥有"
+   ]
+  }
+ ],
+ "heritage_iberian": [
+  {
+   "tag": "建筑链名称",
+   "visible": [
+    "曼荼罗寺庙群"
+   ],
+   "expand": [
+    "曼荼罗寺庙群 I"
+   ],
+   "hover": [],
+   "reject": [
+    "华饰主殿拥有"
+   ]
+  }
+ ],
+ "heritage_indo_aryan": [
+  {
+   "tag": "建筑链名称",
+   "visible": [
+    "曼荼罗寺庙群"
+   ],
+   "expand": [
+    "曼荼罗寺庙群 I"
+   ],
+   "hover": [],
+   "reject": [
+    "华饰主殿拥有"
+   ]
+  }
+ ],
+ "heritage_iranian": [
+  {
+   "tag": "建筑链名称",
+   "visible": [
+    "曼荼罗寺庙群"
+   ],
+   "expand": [
+    "曼荼罗寺庙群 I"
+   ],
+   "hover": [],
+   "reject": [
+    "华饰主殿拥有"
+   ]
+  }
+ ],
+ "heritage_israelite": [
+  {
+   "tag": "占位条件",
+   "visible": [
+    "选取角色的当前或传奇文化已有以色列传承，或其当前文化具有东非传承且角色信奉犹太教。"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "另有动态要求",
+    "见原版脚本"
+   ]
+  },
+  {
+   "tag": "建筑链名称",
+   "visible": [
+    "曼荼罗寺庙群"
+   ],
+   "expand": [
+    "曼荼罗寺庙群 I"
+   ],
+   "hover": [],
+   "reject": [
+    "华饰主殿拥有"
+   ]
+  }
+ ],
+ "heritage_latin": [
+  {
+   "tag": "建筑链名称",
+   "visible": [
+    "曼荼罗寺庙群"
+   ],
+   "expand": [
+    "曼荼罗寺庙群 I"
+   ],
+   "hover": [],
+   "reject": [
+    "华饰主殿拥有"
+   ]
+  }
+ ],
+ "heritage_magyar": [
+  {
+   "tag": "建筑链名称",
+   "visible": [
+    "曼荼罗寺庙群"
+   ],
+   "expand": [
+    "曼荼罗寺庙群 I"
+   ],
+   "hover": [],
+   "reject": [
+    "华饰主殿拥有"
+   ]
+  }
+ ],
+ "heritage_mongolic": [
+  {
+   "tag": "建筑链名称",
+   "visible": [
+    "曼荼罗寺庙群"
+   ],
+   "expand": [
+    "曼荼罗寺庙群 I"
+   ],
+   "hover": [],
+   "reject": [
+    "华饰主殿拥有"
+   ]
+  }
+ ],
+ "heritage_north_germanic": [
+  {
+   "tag": "建筑链名称",
+   "visible": [
+    "曼荼罗寺庙群"
+   ],
+   "expand": [
+    "曼荼罗寺庙群 I"
+   ],
+   "hover": [],
+   "reject": [
+    "华饰主殿拥有"
+   ]
+  }
+ ],
+ "heritage_qiangic": [
+  {
+   "tag": "建筑链名称",
+   "visible": [
+    "曼荼罗寺庙群"
+   ],
+   "expand": [
+    "曼荼罗寺庙群 I"
+   ],
+   "hover": [],
+   "reject": [
+    "华饰主殿拥有"
+   ]
+  }
+ ],
+ "heritage_sahelian": [
+  {
+   "tag": "建筑链名称",
+   "visible": [
+    "曼荼罗寺庙群"
+   ],
+   "expand": [
+    "曼荼罗寺庙群 I"
+   ],
+   "hover": [],
+   "reject": [
+    "华饰主殿拥有"
+   ]
+  }
+ ],
+ "heritage_senegambian": [
+  {
+   "tag": "建筑链名称",
+   "visible": [
+    "曼荼罗寺庙群"
+   ],
+   "expand": [
+    "曼荼罗寺庙群 I"
+   ],
+   "hover": [],
+   "reject": [
+    "华饰主殿拥有"
+   ]
+  }
+ ],
+ "heritage_somalian": [
+  {
+   "tag": "建筑链名称",
+   "visible": [
+    "曼荼罗寺庙群"
+   ],
+   "expand": [
+    "曼荼罗寺庙群 I"
+   ],
+   "hover": [],
+   "reject": [
+    "华饰主殿拥有"
+   ]
+  }
+ ],
+ "heritage_bantu": [
+  {
+   "tag": "建筑链名称",
+   "visible": [
+    "曼荼罗寺庙群"
+   ],
+   "expand": [
+    "曼荼罗寺庙群 I"
+   ],
+   "hover": [],
+   "reject": [
+    "华饰主殿拥有"
+   ]
+  }
+ ],
+ "heritage_south_slavic": [
+  {
+   "tag": "建筑链名称",
+   "visible": [
+    "曼荼罗寺庙群"
+   ],
+   "expand": [
+    "曼荼罗寺庙群 I"
+   ],
+   "hover": [],
+   "reject": [
+    "华饰主殿拥有"
+   ]
+  }
+ ],
+ "heritage_tibetan": [
+  {
+   "tag": "建筑链名称",
+   "visible": [
+    "曼荼罗寺庙群"
+   ],
+   "expand": [
+    "曼荼罗寺庙群 I"
+   ],
+   "hover": [],
+   "reject": [
+    "华饰主殿拥有"
+   ]
+  }
+ ],
+ "heritage_turkic": [
+  {
+   "tag": "建筑链名称",
+   "visible": [
+    "曼荼罗寺庙群"
+   ],
+   "expand": [
+    "曼荼罗寺庙群 I"
+   ],
+   "hover": [],
+   "reject": [
+    "华饰主殿拥有"
+   ]
+  }
+ ],
+ "heritage_ugro_permian": [
+  {
+   "tag": "建筑链名称",
+   "visible": [
+    "曼荼罗寺庙群"
+   ],
+   "expand": [
+    "曼荼罗寺庙群 I"
+   ],
+   "hover": [],
+   "reject": [
+    "华饰主殿拥有"
+   ]
+  }
+ ],
+ "heritage_volga_finnic": [
+  {
+   "tag": "建筑链名称",
+   "visible": [
+    "曼荼罗寺庙群"
+   ],
+   "expand": [
+    "曼荼罗寺庙群 I"
+   ],
+   "hover": [],
+   "reject": [
+    "华饰主殿拥有"
+   ]
+  }
+ ],
+ "heritage_west_african": [
+  {
+   "tag": "建筑链名称",
+   "visible": [
+    "曼荼罗寺庙群"
+   ],
+   "expand": [
+    "曼荼罗寺庙群 I"
+   ],
+   "hover": [],
+   "reject": [
+    "华饰主殿拥有"
+   ]
+  }
+ ],
+ "heritage_west_germanic": [
+  {
+   "tag": "建筑链名称",
+   "visible": [
+    "曼荼罗寺庙群"
+   ],
+   "expand": [
+    "曼荼罗寺庙群 I"
+   ],
+   "hover": [],
+   "reject": [
+    "华饰主殿拥有"
+   ]
+  }
+ ],
+ "heritage_west_slavic": [
+  {
+   "tag": "建筑链名称",
+   "visible": [
+    "曼荼罗寺庙群"
+   ],
+   "expand": [
+    "曼荼罗寺庙群 I"
+   ],
+   "hover": [],
+   "reject": [
+    "华饰主殿拥有"
+   ]
+  }
+ ],
+ "heritage_yoruba": [
+  {
+   "tag": "建筑链名称",
+   "visible": [
+    "曼荼罗寺庙群"
+   ],
+   "expand": [
+    "曼荼罗寺庙群 I"
+   ],
+   "hover": [],
+   "reject": [
+    "华饰主殿拥有"
+   ]
+  }
+ ],
+ "heritage_tocharian": [
+  {
+   "tag": "建筑链名称",
+   "visible": [
+    "曼荼罗寺庙群"
+   ],
+   "expand": [
+    "曼荼罗寺庙群 I"
+   ],
+   "hover": [],
+   "reject": [
+    "华饰主殿拥有"
+   ]
+  }
+ ],
+ "heritage_vlach": [
+  {
+   "tag": "建筑链名称",
+   "visible": [
+    "曼荼罗寺庙群"
+   ],
+   "expand": [
+    "曼荼罗寺庙群 I"
+   ],
+   "hover": [],
+   "reject": [
+    "华饰主殿拥有"
+   ]
+  }
+ ],
+ "heritage_caucasian": [
+  {
+   "tag": "建筑链名称",
+   "visible": [
+    "曼荼罗寺庙群"
+   ],
+   "expand": [
+    "曼荼罗寺庙群 I"
+   ],
+   "hover": [],
+   "reject": [
+    "华饰主殿拥有"
+   ]
+  }
+ ],
+ "heritage_syriac": [
+  {
+   "tag": "建筑链名称",
+   "visible": [
+    "曼荼罗寺庙群"
+   ],
+   "expand": [
+    "曼荼罗寺庙群 I"
+   ],
+   "hover": [],
+   "reject": [
+    "华饰主殿拥有"
+   ]
+  }
+ ],
+ "heritage_phoenician": [
+  {
+   "tag": "建筑链名称",
+   "visible": [
+    "曼荼罗寺庙群"
+   ],
+   "expand": [
+    "曼荼罗寺庙群 I"
+   ],
+   "hover": [],
+   "reject": [
+    "华饰主殿拥有"
+   ]
+  }
+ ],
+ "heritage_gothic": [
+  {
+   "tag": "建筑链名称",
+   "visible": [
+    "曼荼罗寺庙群"
+   ],
+   "expand": [
+    "曼荼罗寺庙群 I"
+   ],
+   "hover": [],
+   "reject": [
+    "华饰主殿拥有"
+   ]
+  }
+ ],
+ "heritage_egyptian": [
+  {
+   "tag": "建筑链名称",
+   "visible": [
+    "曼荼罗寺庙群"
+   ],
+   "expand": [
+    "曼荼罗寺庙群 I"
+   ],
+   "hover": [],
+   "reject": [
+    "华饰主殿拥有"
+   ]
+  }
+ ],
+ "heritage_hunnic": [
+  {
+   "tag": "建筑链名称",
+   "visible": [
+    "曼荼罗寺庙群"
+   ],
+   "expand": [
+    "曼荼罗寺庙群 I"
+   ],
+   "hover": [],
+   "reject": [
+    "华饰主殿拥有"
+   ]
+  }
+ ],
+ "heritage_ancient_greek": [
+  {
+   "tag": "建筑链名称",
+   "visible": [
+    "曼荼罗寺庙群"
+   ],
+   "expand": [
+    "曼荼罗寺庙群 I"
+   ],
+   "hover": [],
+   "reject": [
+    "华饰主殿拥有"
+   ]
+  }
+ ],
+ "heritage_albanian": [
+  {
+   "tag": "建筑链名称",
+   "visible": [
+    "曼荼罗寺庙群"
+   ],
+   "expand": [
+    "曼荼罗寺庙群 I"
+   ],
+   "hover": [],
+   "reject": [
+    "华饰主殿拥有"
+   ]
+  }
+ ],
+ "heritage_tungusic": [
+  {
+   "tag": "建筑链名称",
+   "visible": [
+    "曼荼罗寺庙群"
+   ],
+   "expand": [
+    "曼荼罗寺庙群 I"
+   ],
+   "hover": [],
+   "reject": [
+    "华饰主殿拥有"
+   ]
+  }
+ ],
+ "heritage_nivkh": [
+  {
+   "tag": "建筑链名称",
+   "visible": [
+    "曼荼罗寺庙群"
+   ],
+   "expand": [
+    "曼荼罗寺庙群 I"
+   ],
+   "hover": [],
+   "reject": [
+    "华饰主殿拥有"
+   ]
+  }
+ ],
+ "heritage_japonic": [
+  {
+   "tag": "建筑链名称",
+   "visible": [
+    "曼荼罗寺庙群"
+   ],
+   "expand": [
+    "曼荼罗寺庙群 I"
+   ],
+   "hover": [],
+   "reject": [
+    "华饰主殿拥有"
+   ]
+  }
+ ],
+ "heritage_ainuic": [
+  {
+   "tag": "建筑链名称",
+   "visible": [
+    "曼荼罗寺庙群"
+   ],
+   "expand": [
+    "曼荼罗寺庙群 I"
+   ],
+   "hover": [],
+   "reject": [
+    "华饰主殿拥有"
+   ]
+  }
+ ],
+ "heritage_mon_khmer": [
+  {
+   "tag": "建筑链名称",
+   "visible": [
+    "曼荼罗寺庙群"
+   ],
+   "expand": [
+    "曼荼罗寺庙群 I"
+   ],
+   "hover": [],
+   "reject": [
+    "华饰主殿拥有"
+   ]
+  }
+ ],
+ "heritage_viet": [
+  {
+   "tag": "建筑链名称",
+   "visible": [
+    "曼荼罗寺庙群"
+   ],
+   "expand": [
+    "曼荼罗寺庙群 I"
+   ],
+   "hover": [],
+   "reject": [
+    "华饰主殿拥有"
+   ]
+  }
+ ],
+ "martial_custom_male_only": [
+  {
+   "tag": "占位条件",
+   "visible": [
+    "性别平等规则为默认时此项直接通过。完全平等时，领地法须为仅男性、男性优先或平等。反转时限仅男性或男性优先。"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "另有动态要求",
+    "见原版脚本"
+   ]
+  }
+ ],
+ "martial_custom_female_only": [
+  {
+   "tag": "占位条件",
+   "visible": [
+    "性别平等规则为反转时此项直接通过。默认时领地法只能是仅女性。完全平等时，领地法须为仅女性、女性优先或平等。"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "另有动态要求",
+    "见原版脚本"
+   ]
+  }
+ ],
+ "tradition_winter_warriors": [
+  {
+   "tag": "事件条件",
+   "visible": [
+    "营地",
+    "军需官",
+    "3 个月冷却",
+    "严冬"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": []
+  }
+ ],
+ "tradition_forest_fighters": [
+  {
+   "tag": "地形门槛",
+   "visible": [
+    "选取",
+    "至少一个",
+    "森林",
+    "针叶林"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "没有任何伯爵领"
+   ]
+  }
+ ],
+ "tradition_mountaineers": [
+  {
+   "tag": "地形门槛",
+   "visible": [
+    "选取",
+    "至少一个",
+    "山地",
+    "沙漠山地"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "没有任何伯爵领"
+   ]
+  },
+  {
+   "tag": "事件条件",
+   "visible": [
+    "营地",
+    "军需官",
+    "3 个月冷却",
+    "沙漠山地",
+    "同时有沙漠和山地",
+    "不能混用"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": []
+  }
+ ],
+ "tradition_warriors_of_the_dry": [
+  {
+   "tag": "地形门槛",
+   "visible": [
+    "选取",
+    "至少一个",
+    "旱地",
+    "沙漠"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "没有任何伯爵领"
+   ]
+  }
+ ],
+ "tradition_highland_warriors": [
+  {
+   "tag": "地形门槛",
+   "visible": [
+    "选取",
+    "至少一个",
+    "丘陵"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "没有任何伯爵领"
+   ]
+  }
+ ],
+ "tradition_jungle_warriors": [
+  {
+   "tag": "地形门槛",
+   "visible": [
+    "选取",
+    "至少一个",
+    "丛林"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "没有任何伯爵领"
+   ]
+  }
+ ],
+ "tradition_hit_and_run": [
+  {
+   "tag": "占位条件",
+   "visible": [
+    "除非正在替换掉「骠骑兵突袭」，否则文化不能已有它。"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "另有动态要求",
+    "见原版脚本"
+   ]
+  }
+ ],
+ "tradition_horse_breeder": [
+  {
+   "tag": "占位条件",
+   "visible": [
+    "文化符合原版轻骑兵、重骑兵或弓骑兵任一解锁条件，或选取角色属于游牧政体或拥有「游牧之道」。"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "另有动态要求",
+    "见原版脚本"
+   ]
+  },
+  {
+   "tag": "贸易专长",
+   "visible": [
+    "驮兽类贸易专长增加"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "驮兽类经验获取"
+   ]
+  }
+ ],
+ "tradition_futuwaa": [
+  {
+   "tag": "生活方式联动",
+   "visible": [
+    "战术大师",
+    "角色已解锁",
+    "未触发",
+    "重步兵",
+    "伤害 +10%",
+    "坚韧 +10%"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": []
+  }
+ ],
+ "tradition_mubarizuns": [
+  {
+   "tag": "占位条件",
+   "visible": [
+    "除非正在替换掉「干旱战士」，否则文化不能已有它。"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "另有动态要求",
+    "见原版脚本"
+   ]
+  },
+  {
+   "tag": "生活方式联动",
+   "visible": [
+    "战术大师",
+    "角色已解锁",
+    "未触发",
+    "重步兵",
+    "伤害 +10%",
+    "坚韧 +10%"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": []
+  }
+ ],
+ "tradition_desert_ribat": [
+  {
+   "tag": "地形门槛",
+   "visible": [
+    "选取",
+    "至少一个",
+    "旱地",
+    "沙漠"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "没有任何伯爵领"
+   ]
+  },
+  {
+   "tag": "生活方式联动",
+   "visible": [
+    "战术大师",
+    "角色已解锁",
+    "未触发",
+    "轻骑兵",
+    "伤害 +10%",
+    "追击 +10%"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": []
+  }
+ ],
+ "tradition_land_of_the_bow": [
+  {
+   "tag": "生活方式联动",
+   "visible": [
+    "战术大师",
+    "角色已解锁",
+    "未触发",
+    "弓手",
+    "伤害 +10%",
+    "掩护 +10%"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": []
+  }
+ ],
+ "tradition_druzhina": [
+  {
+   "tag": "生活方式联动",
+   "visible": [
+    "战术大师",
+    "角色已解锁",
+    "未触发",
+    "重步兵",
+    "伤害 +10%",
+    "坚韧 +10%"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": []
+  }
+ ],
+ "tradition_hussar": [
+  {
+   "tag": "占位条件",
+   "visible": [
+    "除非正在替换掉「突袭撤退策略」，否则文化不能已有它。"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "另有动态要求",
+    "见原版脚本"
+   ]
+  },
+  {
+   "tag": "生活方式联动",
+   "visible": [
+    "战术大师",
+    "角色已解锁",
+    "未触发",
+    "轻骑兵",
+    "伤害 +10%",
+    "追击 +10%"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": []
+  }
+ ],
+ "tradition_horn_mountain_skirmishing": [
+  {
+   "tag": "地形门槛",
+   "visible": [
+    "选取",
+    "至少一个",
+    "山地",
+    "沙漠山地"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "没有任何伯爵领"
+   ]
+  },
+  {
+   "tag": "生活方式联动",
+   "visible": [
+    "战术大师",
+    "角色已解锁",
+    "未触发",
+    "散兵",
+    "伤害 +10%",
+    "坚韧 +10%"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": []
+  }
+ ],
+ "tradition_bush_hunting": [
+  {
+   "tag": "生活方式联动",
+   "visible": [
+    "战术大师",
+    "角色已解锁",
+    "未触发",
+    "弓手",
+    "伤害 +10%",
+    "掩护 +10%"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": []
+  }
+ ],
+ "tradition_mobile_guards": [
+  {
+   "tag": "生活方式联动",
+   "visible": [
+    "战术大师",
+    "角色已解锁",
+    "未触发",
+    "散兵",
+    "伤害 +10%",
+    "坚韧 +10%"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": []
+  }
+ ],
+ "tradition_khadga_puja": [
+  {
+   "tag": "生活方式联动",
+   "visible": [
+    "战术大师",
+    "角色已解锁",
+    "未触发",
+    "重步兵",
+    "伤害 +10%",
+    "坚韧 +10%"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": []
+  }
+ ],
+ "tradition_garuda_warriors": [
+  {
+   "tag": "生活方式联动",
+   "visible": [
+    "战术大师",
+    "角色已解锁",
+    "未触发",
+    "重步兵",
+    "伤害 +10%",
+    "坚韧 +10%"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": []
+  }
+ ],
+ "tradition_burman_royal_army": [
+  {
+   "tag": "生活方式联动",
+   "visible": [
+    "战术大师",
+    "角色已解锁",
+    "未触发",
+    "重步兵",
+    "伤害 +10%",
+    "坚韧 +10%"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": []
+  }
+ ],
+ "tradition_mountain_herding": [
+  {
+   "tag": "地形门槛",
+   "visible": [
+    "选取",
+    "至少一个",
+    "山地",
+    "沙漠山地"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "没有任何伯爵领"
+   ]
+  },
+  {
+   "tag": "生活方式联动",
+   "visible": [
+    "战术大师",
+    "角色已解锁",
+    "未触发",
+    "散兵",
+    "伤害 +10%",
+    "坚韧 +10%"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": []
+  }
+ ],
+ "tradition_forest_wardens": [
+  {
+   "tag": "地形门槛",
+   "visible": [
+    "选取",
+    "至少一个",
+    "森林",
+    "针叶林"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "没有任何伯爵领"
+   ]
+  },
+  {
+   "tag": "贸易专长",
+   "visible": [
+    "木工制品类贸易专长增加"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "木工制品类经验获取"
+   ]
+  },
+  {
+   "tag": "生活方式联动",
+   "visible": [
+    "战术大师",
+    "角色已解锁",
+    "未触发",
+    "弓手",
+    "伤害 +10%",
+    "掩护 +10%"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": []
+  },
+  {
+   "tag": "狩猎联动",
+   "visible": [
+    "狩猎成功率",
+    "主办者的文化",
+    "文化加值 +5",
+    "10% 至 80%",
+    "针叶林",
+    "森林"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": []
+  }
+ ],
+ "tradition_upland_skirmishing": [
+  {
+   "tag": "地形门槛",
+   "visible": [
+    "选取",
+    "至少一个",
+    "丘陵"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "没有任何伯爵领"
+   ]
+  },
+  {
+   "tag": "生活方式联动",
+   "visible": [
+    "战术大师",
+    "角色已解锁",
+    "未触发",
+    "散兵",
+    "伤害 +10%",
+    "坚韧 +10%"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": []
+  }
+ ],
+ "tradition_amharic_highlanders": [
+  {
+   "tag": "地形门槛",
+   "visible": [
+    "选取",
+    "至少一个",
+    "丘陵"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "没有任何伯爵领"
+   ]
+  },
+  {
+   "tag": "建筑联动",
+   "visible": [
+    "丘陵上的村庄区",
+    "附属槽",
+    "防御方优势",
+    "驻扎兵士控制力",
+    "各级总加成",
+    "I+1+2+1",
+    "II+1+4+1",
+    "III+1+6+1",
+    "IV+1+8+1"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": []
+  }
+ ],
+ "tradition_polders": [
+  {
+   "tag": "地形门槛",
+   "visible": [
+    "选取",
+    "至少有一个",
+    "沿海"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "没有任何伯爵领"
+   ]
+  },
+  {
+   "tag": "狩猎联动",
+   "visible": [
+    "狩猎成功率",
+    "主办者的文化",
+    "文化加值 +5",
+    "10% 至 80%",
+    "平原",
+    "洪泛平原",
+    "湿地"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": []
+  }
+ ],
+ "tradition_caucasian_wolves": [
+  {
+   "tag": "地形门槛",
+   "visible": [
+    "选取",
+    "至少一个",
+    "山地",
+    "沙漠山地"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "没有任何伯爵领"
+   ]
+  },
+  {
+   "tag": "生活方式联动",
+   "visible": [
+    "战术大师",
+    "角色已解锁",
+    "未触发",
+    "重骑兵",
+    "伤害 +10%",
+    "追击 +10%"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": []
+  }
+ ],
+ "tradition_hird": [
+  {
+   "tag": "占位条件",
+   "visible": [
+    "选取角色的政体须具有部落制标记。"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "另有动态要求",
+    "见原版脚本"
+   ]
+  },
+  {
+   "tag": "生活方式联动",
+   "visible": [
+    "战术大师",
+    "角色已解锁",
+    "未触发",
+    "重步兵",
+    "伤害 +10%",
+    "坚韧 +10%"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": []
+  }
+ ],
+ "tradition_legalistic": [
+  {
+   "tag": "占位条件",
+   "visible": [
+    "选取角色的信仰须有属灵或世俗领袖教义，满足一项即可。"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "另有动态要求",
+    "见原版脚本"
+   ]
+  }
+ ],
+ "tradition_hereditary_hierarchy": [
+  {
+   "tag": "占位条件",
+   "visible": [
+    "选取角色的政体须具有封建制标记。"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "另有动态要求",
+    "见原版脚本"
+   ]
+  }
+ ],
+ "tradition_gardening": [
+  {
+   "tag": "贸易专长",
+   "visible": [
+    "舒适品类贸易专长增加"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "舒适品类经验获取"
+   ]
+  }
+ ],
+ "tradition_female_only_inheritance": [
+  {
+   "tag": "占位条件",
+   "visible": [
+    "性别平等游戏规则不能设为反转。",
+    "角色的主头衔法和领地法均不能是仅男性或男性优先。"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "另有动态要求",
+    "见原版脚本"
+   ]
+  }
+ ],
+ "tradition_male_only_inheritance": [
+  {
+   "tag": "占位条件",
+   "visible": [
+    "性别平等游戏规则须设为反转。",
+    "角色的主头衔法和领地法均不能是仅女性或女性优先。"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "另有动态要求",
+    "见原版脚本"
+   ]
+  }
+ ],
+ "tradition_roman_legacy": [
+  {
+   "tag": "生活方式联动",
+   "visible": [
+    "战术大师",
+    "角色已解锁",
+    "未触发",
+    "重骑兵",
+    "伤害 +10%",
+    "追击 +10%"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": []
+  }
+ ],
+ "tradition_metal_craftsmanship": [
+  {
+   "tag": "贸易专长",
+   "visible": [
+    "基础金属类贸易专长增加"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "基础金属类经验获取"
+   ]
+  }
+ ],
+ "tradition_fervent_temple_builders": [
+  {
+   "tag": "建筑与地产",
+   "visible": [
+    "神殿建筑建造花费"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": []
+  }
+ ],
+ "tradition_agrarian": [
+  {
+   "tag": "地形门槛",
+   "visible": [
+    "选取",
+    "至少一个",
+    "农田",
+    "洪泛平原"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "没有任何伯爵领"
+   ]
+  },
+  {
+   "tag": "贸易专长",
+   "visible": [
+    "谷物类贸易专长增加"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "谷物类经验获取"
+   ]
+  }
+ ],
+ "tradition_pastoralists": [
+  {
+   "tag": "贸易专长",
+   "visible": [
+    "驮兽类贸易专长增加"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "驮兽类经验获取"
+   ]
+  }
+ ],
+ "tradition_forest_folk": [
+  {
+   "tag": "地形门槛",
+   "visible": [
+    "选取",
+    "至少一个",
+    "森林",
+    "针叶林"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "没有任何伯爵领"
+   ]
+  },
+  {
+   "tag": "贸易专长",
+   "visible": [
+    "木工制品类贸易专长增加"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "木工制品类经验获取"
+   ]
+  },
+  {
+   "tag": "狩猎联动",
+   "visible": [
+    "狩猎成功率",
+    "主办者的文化",
+    "文化加值 +5",
+    "10% 至 80%",
+    "针叶林",
+    "森林"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": []
+  }
+ ],
+ "tradition_mountain_homes": [
+  {
+   "tag": "地形门槛",
+   "visible": [
+    "选取",
+    "至少一个",
+    "山地",
+    "沙漠山地"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "没有任何伯爵领"
+   ]
+  },
+  {
+   "tag": "占位条件",
+   "visible": [
+    "排除「喜马拉雅定居者」「山地农田」「八洲」，也排除阿拉伯、柏柏尔、西蕃、氐羌、西斯拉夫传承。本文化还不能有伯爵领的头衔省份在喜马拉雅地区。"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "另有动态要求",
+    "见原版脚本"
+   ]
+  },
+  {
+   "tag": "狩猎联动",
+   "visible": [
+    "狩猎成功率",
+    "主办者的文化",
+    "文化加值 +5",
+    "10% 至 80%",
+    "山地",
+    "沙漠山地",
+    "沙漠"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": []
+  }
+ ],
+ "tradition_dryland_dwellers": [
+  {
+   "tag": "地形门槛",
+   "visible": [
+    "选取",
+    "至少一个",
+    "旱地",
+    "沙漠"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "没有任何伯爵领"
+   ]
+  },
+  {
+   "tag": "狩猎联动",
+   "visible": [
+    "狩猎成功率",
+    "主办者的文化",
+    "文化加值 +5",
+    "10% 至 80%",
+    "旱地",
+    "沙漠"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": []
+  }
+ ],
+ "tradition_wetlanders": [
+  {
+   "tag": "地形门槛",
+   "visible": [
+    "选取",
+    "至少一个",
+    "湿地"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "没有任何伯爵领"
+   ]
+  },
+  {
+   "tag": "狩猎联动",
+   "visible": [
+    "狩猎成功率",
+    "主办者的文化",
+    "文化加值 +5",
+    "10% 至 80%",
+    "平原",
+    "洪泛平原",
+    "湿地"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": []
+  }
+ ],
+ "tradition_hidden_cities": [
+  {
+   "tag": "地形门槛",
+   "visible": [
+    "选取",
+    "至少一个",
+    "丛林"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "没有任何伯爵领"
+   ]
+  }
+ ],
+ "tradition_city_keepers": [
+  {
+   "tag": "占位条件",
+   "visible": [
+    "有「权力之路」或「天下万民」功能时，允许行政机制、封建制、氏族制或日本封建制。另有「丝绸与白银」时也允许共和制。",
+    "上述两项都未启用而有「丝绸与白银」时，允许封建制、氏族制或共和制。",
+    "三项功能都未启用时，允许封建制或氏族制。"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "另有动态要求",
+    "见原版脚本"
+   ]
+  }
+ ],
+ "tradition_maritime_mercantilism": [
+  {
+   "tag": "地形门槛",
+   "visible": [
+    "选取",
+    "至少有一个",
+    "沿海"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "没有任何伯爵领"
+   ]
+  },
+  {
+   "tag": "占位条件",
+   "visible": [
+    "除非正在替换掉「季风商人」，否则文化不能已有它。"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "另有动态要求",
+    "见原版脚本"
+   ]
+  }
+ ],
+ "tradition_monastic_communities": [
+  {
+   "tag": "占位条件",
+   "visible": [
+    "选取角色的礼仪须启用宣誓修行的规则。"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "另有动态要求",
+    "见原版脚本"
+   ]
+  }
+ ],
+ "tradition_brewery": [
+  {
+   "tag": "贸易专长",
+   "visible": [
+    "酒精饮料类贸易专长增加"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "酒精饮料类经验获取"
+   ]
+  }
+ ],
+ "tradition_byzantine_succession": [
+  {
+   "tag": "占位条件",
+   "visible": [
+    "文化有拜占庭传承，或选取角色持有拜占庭帝国、罗马帝国或东罗马帝国。",
+    "选取角色须持有拜占庭帝国、罗马帝国或东罗马帝国。"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "另有动态要求",
+    "见原版脚本"
+   ]
+  }
+ ],
+ "tradition_lords_of_the_elephant": [
+  {
+   "tag": "占位条件",
+   "visible": [
+    "至少一块本文化伯爵领的头衔省份位于象兵革新区，或本文化已发现「象兵」。"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "另有动态要求",
+    "见原版脚本"
+   ]
+  }
+ ],
+ "tradition_horse_lords": [
+  {
+   "tag": "生活方式联动",
+   "visible": [
+    "战术大师",
+    "角色已解锁",
+    "未触发",
+    "弓骑兵",
+    "伤害 +10%",
+    "掩护 +10%"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": []
+  },
+  {
+   "tag": "狩猎联动",
+   "visible": [
+    "狩猎成功率",
+    "主办者的文化",
+    "文化加值 +5",
+    "10% 至 80%",
+    "草原"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": []
+  }
+ ],
+ "tradition_saharan_nomads": [
+  {
+   "tag": "占位条件",
+   "visible": [
+    "至少一块本文化伯爵领的头衔省份位于撒哈拉指定区域。",
+    "至少一块本文化伯爵领的头衔省份位于撒哈拉指定区域。"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "另有动态要求",
+    "见原版脚本"
+   ]
+  },
+  {
+   "tag": "狩猎联动",
+   "visible": [
+    "狩猎成功率",
+    "主办者的文化",
+    "文化加值 +5",
+    "10% 至 80%",
+    "沙漠",
+    "绿洲"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": []
+  }
+ ],
+ "tradition_visigothic_codes": [
+  {
+   "tag": "占位条件",
+   "visible": [
+    "选取角色须信奉基督教宗教组下的信仰。"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "另有动态要求",
+    "见原版脚本"
+   ]
+  }
+ ],
+ "tradition_himalayan_settlers": [
+  {
+   "tag": "占位条件",
+   "visible": [
+    "有西蕃或氐羌传承，或至少一块本文化伯爵领的头衔省份在喜马拉雅地区。",
+    "有西蕃或氐羌传承，或至少一块本文化伯爵领的头衔省份在喜马拉雅地区。"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "另有动态要求",
+    "见原版脚本"
+   ]
+  },
+  {
+   "tag": "生活方式联动",
+   "visible": [
+    "战术大师",
+    "角色已解锁",
+    "未触发",
+    "重步兵",
+    "伤害 +10%",
+    "坚韧 +10%"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": []
+  },
+  {
+   "tag": "事件条件",
+   "visible": [
+    "营地",
+    "军需官",
+    "3 个月冷却",
+    "沙漠山地",
+    "同时有沙漠和山地",
+    "不能混用"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": []
+  }
+ ],
+ "tradition_desert_nomads": [
+  {
+   "tag": "占位条件",
+   "visible": [
+    "本文化是贝都因或其后裔，或至少一个直接父文化拥有「沙漠旅者」。"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "另有动态要求",
+    "见原版脚本"
+   ]
+  },
+  {
+   "tag": "事件条件",
+   "visible": [
+    "营地",
+    "军需官",
+    "3 个月冷却",
+    "沙漠山地",
+    "同时有沙漠和山地",
+    "不能混用"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": []
+  }
+ ],
+ "tradition_mountaineer_ruralism": [
+  {
+   "tag": "地形门槛",
+   "visible": [
+    "选取",
+    "至少一个",
+    "山地",
+    "沙漠山地"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "没有任何伯爵领"
+   ]
+  },
+  {
+   "tag": "占位条件",
+   "visible": [
+    "不能拥有「喜马拉雅定居者」「山地家园」「八洲」中任一项，本文化也不能有伯爵领的头衔省份位于喜马拉雅地区。"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "另有动态要求",
+    "见原版脚本"
+   ]
+  },
+  {
+   "tag": "生活方式联动",
+   "visible": [
+    "战术大师",
+    "角色已解锁",
+    "未触发",
+    "重步兵",
+    "伤害 +10%",
+    "坚韧 +10%"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": []
+  }
+ ],
+ "tradition_nubian_warrior_queens": [
+  {
+   "tag": "占位条件",
+   "visible": [
+    "性别平等游戏规则不能设为反转。"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "另有动态要求",
+    "见原版脚本"
+   ]
+  }
+ ],
+ "tradition_nubian_warrior_kings": [
+  {
+   "tag": "占位条件",
+   "visible": [
+    "性别平等游戏规则须设为反转。"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "另有动态要求",
+    "见原版脚本"
+   ]
+  }
+ ],
+ "tradition_sacred_mountains": [
+  {
+   "tag": "地形门槛",
+   "visible": [
+    "选取",
+    "至少一个",
+    "山地",
+    "沙漠山地"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "没有任何伯爵领"
+   ]
+  },
+  {
+   "tag": "占位条件",
+   "visible": [
+    "选取角色的政体须具有部落制标记。",
+    "排除非洲之角、东非、西蕃和氐羌传承。排除「喜马拉雅定居者」，也排除有伯爵领头衔省份在喜马拉雅地区的文化。"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "另有动态要求",
+    "见原版脚本"
+   ]
+  }
+ ],
+ "tradition_sacred_groves": [
+  {
+   "tag": "地形门槛",
+   "visible": [
+    "选取",
+    "至少一个",
+    "森林",
+    "针叶林",
+    "丛林"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "没有任何伯爵领"
+   ]
+  },
+  {
+   "tag": "占位条件",
+   "visible": [
+    "选取角色的政体须具有部落制标记。"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "另有动态要求",
+    "见原版脚本"
+   ]
+  }
+ ],
+ "tradition_culinary_art": [
+  {
+   "tag": "地形门槛",
+   "visible": [
+    "选取",
+    "至少一个",
+    "农田",
+    "洪泛平原"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "没有任何伯爵领"
+   ]
+  }
+ ],
+ "tradition_sorcerous_metallurgy": [
+  {
+   "tag": "占位条件",
+   "visible": [
+    "选取角色的礼仪不能把巫术列作罪行或遭到忌讳。"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "另有动态要求",
+    "见原版脚本"
+   ]
+  }
+ ],
+ "tradition_mystical_ancestors": [
+  {
+   "tag": "占位条件",
+   "visible": [
+    "本文化须有一个父文化或更早的祖先文化已具备「神话祖先」。"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "另有动态要求",
+    "见原版脚本"
+   ]
+  }
+ ],
+ "tradition_medicinal_plants": [
+  {
+   "tag": "贸易专长",
+   "visible": [
+    "药物类贸易专长增加"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "药物类经验获取"
+   ]
+  }
+ ],
+ "tradition_spartan": [
+  {
+   "tag": "占位条件",
+   "visible": [
+    "选取角色的政体不能有部落制标记。"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "另有动态要求",
+    "见原版脚本"
+   ]
+  }
+ ],
+ "tradition_hunters": [
+  {
+   "tag": "贸易专长",
+   "visible": [
+    "肉类贸易专长增加"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "肉类经验获取"
+   ]
+  }
+ ],
+ "tradition_vegetarianism": [
+  {
+   "tag": "贸易专长",
+   "visible": [
+    "谷物类贸易专长增加",
+    "纺织原料类贸易专长增加"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "谷物类经验获取",
+    "纺织原料类经验获取"
+   ]
+  }
+ ],
+ "tradition_music_theory": [
+  {
+   "tag": "占位条件",
+   "visible": [
+    "需要「皇家宫廷」功能。"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "另有动态要求",
+    "见原版脚本"
+   ]
+  }
+ ],
+ "tradition_fishermen": [
+  {
+   "tag": "地形门槛",
+   "visible": [
+    "选取",
+    "至少有一个",
+    "沿海"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "没有任何伯爵领"
+   ]
+  },
+  {
+   "tag": "贸易专长",
+   "visible": [
+    "肉类贸易专长增加"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "肉类经验获取"
+   ]
+  }
+ ],
+ "tradition_artisans": [
+  {
+   "tag": "贸易专长",
+   "visible": [
+    "奢侈物品类贸易专长增加",
+    "衣物类贸易专长增加"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "奢侈物品类经验获取",
+    "衣物类经验获取"
+   ]
+  }
+ ],
+ "tradition_noble_adoption": [
+  {
+   "tag": "占位条件",
+   "visible": [
+    "游戏规则不能禁止收养。"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "另有动态要求",
+    "见原版脚本"
+   ]
+  }
+ ],
+ "tradition_fp1_coastal_warriors": [
+  {
+   "tag": "地形门槛",
+   "visible": [
+    "选取",
+    "至少有一个",
+    "沿海"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "没有任何伯爵领"
+   ]
+  },
+  {
+   "tag": "生活方式联动",
+   "visible": [
+    "战术大师",
+    "角色已解锁",
+    "未触发",
+    "长枪兵",
+    "伤害 +10%",
+    "坚韧 +10%",
+    "弓手",
+    "伤害 +10%",
+    "掩护 +10%",
+    "重步兵",
+    "伤害 +10%",
+    "坚韧 +10%"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": []
+  }
+ ],
+ "tradition_fp3_frontier_warriors": [
+  {
+   "tag": "占位条件",
+   "visible": [
+    "至少一块本文化伯爵领内有省份位于河中、呼罗珊或塔里木草原地区。"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "另有动态要求",
+    "见原版脚本"
+   ]
+  },
+  {
+   "tag": "生活方式联动",
+   "visible": [
+    "战术大师",
+    "角色已解锁",
+    "未触发",
+    "重骑兵",
+    "伤害 +10%",
+    "追击 +10%"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": []
+  }
+ ],
+ "tradition_fp3_irrigation_experts": [
+  {
+   "tag": "地形门槛",
+   "visible": [
+    "选取",
+    "至少一个",
+    "旱地",
+    "沙漠",
+    "沙漠山地"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "没有任何伯爵领"
+   ]
+  },
+  {
+   "tag": "狩猎联动",
+   "visible": [
+    "狩猎成功率",
+    "主办者的文化",
+    "文化加值 +5",
+    "10% 至 80%",
+    "旱地",
+    "沙漠"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": []
+  }
+ ],
+ "tradition_fp3_beacon_of_learning": [
+  {
+   "tag": "贸易专长",
+   "visible": [
+    "书籍类贸易专长增加"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "书籍类经验获取"
+   ]
+  }
+ ],
+ "tradition_fp3_jirga": [
+  {
+   "tag": "占位条件",
+   "visible": [
+    "选取角色的政体须具有部落制标记。"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "另有动态要求",
+    "见原版脚本"
+   ]
+  }
+ ],
+ "tradition_fp3_pragmatic_creed": [
+  {
+   "tag": "地形门槛",
+   "visible": [
+    "选取",
+    "至少一个",
+    "山地",
+    "沙漠山地"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "没有任何伯爵领"
+   ]
+  },
+  {
+   "tag": "生活方式联动",
+   "visible": [
+    "战术大师",
+    "角色已解锁",
+    "未触发",
+    "长枪兵",
+    "伤害 +10%",
+    "坚韧 +10%"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": []
+  }
+ ],
+ "tradition_fp3_fierce_independence": [
+  {
+   "tag": "生活方式联动",
+   "visible": [
+    "战术大师",
+    "角色已解锁",
+    "未触发",
+    "轻骑兵",
+    "伤害 +10%",
+    "追击 +10%"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": []
+  }
+ ],
+ "tradition_ep3_indomitable_azatani": [
+  {
+   "tag": "占位条件",
+   "visible": [
+    "除非正在替换掉「育马者」，否则文化不能已有它。"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "另有动态要求",
+    "见原版脚本"
+   ]
+  },
+  {
+   "tag": "生活方式联动",
+   "visible": [
+    "战术大师",
+    "角色已解锁",
+    "未触发",
+    "轻骑兵",
+    "伤害 +10%",
+    "追击 +10%"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": []
+  }
+ ],
+ "tradition_ep3_audacious_cadets": [
+  {
+   "tag": "占位条件",
+   "visible": [
+    "除非正在替换掉「雇佣兵」，否则文化不能已有它。"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "另有动态要求",
+    "见原版脚本"
+   ]
+  },
+  {
+   "tag": "生活方式联动",
+   "visible": [
+    "战术大师",
+    "角色已解锁",
+    "未触发",
+    "重骑兵",
+    "伤害 +10%",
+    "追击 +10%"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": []
+  }
+ ],
+ "tradition_ep3_imperial_tagmata": [
+  {
+   "tag": "生活方式联动",
+   "visible": [
+    "战术大师",
+    "角色已解锁",
+    "未触发",
+    "重骑兵",
+    "伤害 +10%",
+    "追击 +10%",
+    "散兵",
+    "伤害 +10%",
+    "坚韧 +10%",
+    "弓手",
+    "伤害 +10%",
+    "掩护 +10%",
+    "长枪兵",
+    "伤害 +10%",
+    "坚韧 +10%"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": []
+  }
+ ],
+ "tradition_ep3_roman_ceremonies": [
+  {
+   "tag": "占位条件",
+   "visible": [
+    "本文化是希腊或其后裔，或具有拜占庭传承，或选取角色持有拜占庭帝国、罗马帝国或东罗马帝国。"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "另有动态要求",
+    "见原版脚本"
+   ]
+  }
+ ],
+ "tradition_ep3_palace_politics": [
+  {
+   "tag": "占位条件",
+   "visible": [
+    "本文化是希腊或其后裔，或具有拜占庭传承，或选取角色持有拜占庭帝国、罗马帝国或东罗马帝国。"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "另有动态要求",
+    "见原版脚本"
+   ]
+  },
+  {
+   "tag": "生活方式联动",
+   "visible": [
+    "战术大师",
+    "角色已解锁",
+    "未触发",
+    "重步兵",
+    "伤害 +10%",
+    "坚韧 +10%"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": []
+  }
+ ],
+ "tradition_mpo_iron_cavalry": [
+  {
+   "tag": "占位条件",
+   "visible": [
+    "有东胡、突厥或马扎尔传承，或选取角色属于游牧政体或拥有「游牧之道」。",
+    "若选取角色为游牧政体，则在其住所上检查「异域盔甲」或更高等级。原脚本使用可选的住所作用域。",
+    "其他政体的角色须拥有「游牧之道」。"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "另有动态要求",
+    "见原版脚本"
+   ]
+  }
+ ],
+ "tradition_mpo_wolves_of_the_deep_steppe": [
+  {
+   "tag": "占位条件",
+   "visible": [
+    "有东胡、突厥或马扎尔传承，或选取角色属于游牧政体或拥有「游牧之道」。",
+    "选取角色的政体须有游牧制标记。"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "另有动态要求",
+    "见原版脚本"
+   ]
+  }
+ ],
+ "tradition_devoted_horsemanship": [
+  {
+   "tag": "占位条件",
+   "visible": [
+    "有东胡、突厥或马扎尔传承，或选取角色属于游牧政体或拥有「游牧之道」。",
+    "有东胡、突厥或马扎尔传承，或选取角色属于游牧政体或拥有「游牧之道」。"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "另有动态要求",
+    "见原版脚本"
+   ]
+  }
+ ],
+ "tradition_saharan_traders": [
+  {
+   "tag": "地形门槛",
+   "visible": [
+    "选取",
+    "至少一个",
+    "绿洲"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "没有任何伯爵领"
+   ]
+  },
+  {
+   "tag": "占位条件",
+   "visible": [
+    "本文化至少有一块伯爵领的头衔省份在撒哈拉商人区域。",
+    "若未在替换「陆上商队」或「丝路商人」，则不能已有二者中任何一项。"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "另有动态要求",
+    "见原版脚本"
+   ]
+  },
+  {
+   "tag": "贸易专长",
+   "visible": [
+    "贵金属类贸易专长增加",
+    "盐类贸易专长增加"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "贵金属类经验获取",
+    "盐类经验获取"
+   ]
+  }
+ ],
+ "tradition_monsoon_traders": [
+  {
+   "tag": "占位条件",
+   "visible": [
+    "本文化至少有一块伯爵领的头衔省份在季风商人区域。",
+    "除非正在替换掉「海洋重商主义」，否则文化不能已有它。"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "另有动态要求",
+    "见原版脚本"
+   ]
+  },
+  {
+   "tag": "贸易专长",
+   "visible": [
+    "奢侈消费品类贸易专长增加",
+    "熏香类贸易专长增加",
+    "奢侈物品类贸易专长增加"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "奢侈消费品类经验获取",
+    "熏香类经验获取",
+    "奢侈物品类经验获取"
+   ]
+  }
+ ],
+ "tradition_contract_warfare": [
+  {
+   "tag": "占位条件",
+   "visible": [
+    "选取角色须已实施共和国军队组织法「雇佣兵部队」。"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "另有动态要求",
+    "见原版脚本"
+   ]
+  }
+ ],
+ "tradition_tgp_bushido": [
+  {
+   "tag": "占位条件",
+   "visible": [
+    "文化领袖须为日本封建制，其最高领主须有将军标记。",
+    "文化领袖须为日本封建制，其最高领主须有将军标记。"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "另有动态要求",
+    "见原版脚本"
+   ]
+  }
+ ],
+ "tradition_tgp_rice_cultivators": [
+  {
+   "tag": "地形门槛",
+   "visible": [
+    "选取",
+    "至少一个",
+    "梯田丘陵"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "没有任何伯爵领"
+   ]
+  },
+  {
+   "tag": "贸易专长",
+   "visible": [
+    "谷物类贸易专长增加"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "谷物类经验获取"
+   ]
+  }
+ ],
+ "tradition_tgp_imperial_peace": [
+  {
+   "tag": "占位条件",
+   "visible": [
+    "文化领袖须为日本行政制或日本封建制。"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "另有动态要求",
+    "见原版脚本"
+   ]
+  }
+ ],
+ "tradition_tgp_warrior_monks": [
+  {
+   "tag": "占位条件",
+   "visible": [
+    "文化领袖须信奉佛教，且其信仰具有「法界圆融」。"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "另有动态要求",
+    "见原版脚本"
+   ]
+  }
+ ],
+ "tradition_tgp_ephemeral_grace": [
+  {
+   "tag": "占位条件",
+   "visible": [
+    "文化领袖的信仰具有「法界圆融」，或领袖信奉神道教。"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "另有动态要求",
+    "见原版脚本"
+   ]
+  }
+ ],
+ "tradition_cultural_primacy": [
+  {
+   "tag": "占位条件",
+   "visible": [
+    "选取角色的文化有中华传承，或该角色持有「中华」头衔。"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "另有动态要求",
+    "见原版脚本"
+   ]
+  }
+ ],
+ "tradition_maritime_way_of_life": [
+  {
+   "tag": "占位条件",
+   "visible": [
+    "本文化有南岛传承，或选取角色的领国内有伯爵领的文化具备该传承。"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "另有动态要求",
+    "见原版脚本"
+   ]
+  }
+ ],
+ "tradition_tgp_hydraulic_builders": [
+  {
+   "tag": "占位条件",
+   "visible": [
+    "选取角色的政体须有曼荼罗制标记。",
+    "选取角色的政体须有曼荼罗制标记。",
+    "本文化有孟－吉蔑传承，或选取角色的领国内有伯爵领的文化具备该传承。"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "另有动态要求",
+    "见原版脚本"
+   ]
+  }
+ ],
+ "tradition_tgp_fortified_strongholds": [
+  {
+   "tag": "占位条件",
+   "visible": [
+    "选取角色的政体须有曼荼罗制标记。",
+    "本文化具有泰或缅甸传承，或选取角色领国内有伯爵领的文化具备其中之一。"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "另有动态要求",
+    "见原版脚本"
+   ]
+  }
+ ],
+ "tradition_tgp_religious_hospitality": [
+  {
+   "tag": "占位条件",
+   "visible": [
+    "选取角色的政体须有曼荼罗制标记。"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "另有动态要求",
+    "见原版脚本"
+   ]
+  }
+ ],
+ "tradition_tgp_esoteric_power": [
+  {
+   "tag": "占位条件",
+   "visible": [
+    "本文化有南岛传承，或选取角色的领国内有伯爵领的文化具备该传承。",
+    "选取角色的政体须有曼荼罗制标记。"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "另有动态要求",
+    "见原版脚本"
+   ]
+  }
+ ],
+ "tradition_tgp_barangay_confederations": [
+  {
+   "tag": "占位条件",
+   "visible": [
+    "选取角色的政体须具有部落制标记。",
+    "本文化有南岛传承，或选取角色的领国内有伯爵领的文化具备该传承。"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "另有动态要求",
+    "见原版脚本"
+   ]
+  }
+ ],
+ "tradition_tgp_mountain_island": [
+  {
+   "tag": "地形门槛",
+   "visible": [
+    "选取",
+    "至少一个",
+    "山地",
+    "沙漠山地"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "没有任何伯爵领"
+   ]
+  },
+  {
+   "tag": "占位条件",
+   "visible": [
+    "排除「喜马拉雅定居者」「山地农田」「山地家园」，也排除阿拉伯、柏柏尔、西蕃、氐羌、西斯拉夫传承。本文化还不能有伯爵领的头衔省份在喜马拉雅地区。",
+    "至少一块本文化伯爵领的头衔省份须位于日本区域。"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "另有动态要求",
+    "见原版脚本"
+   ]
+  }
+ ],
+ "tradition_stratified_society": [
+  {
+   "tag": "占位条件",
+   "visible": [
+    "文化领袖的政体须允许使用功绩机制。"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "另有动态要求",
+    "见原版脚本"
+   ]
+  }
+ ],
+ "tradition_tgp_court_machinations": [
+  {
+   "tag": "占位条件",
+   "visible": [
+    "选取角色须持有「中华」头衔。"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "另有动态要求",
+    "见原版脚本"
+   ]
+  }
+ ],
+ "tradition_scholar_officials": [
+  {
+   "tag": "占位条件",
+   "visible": [
+    "选取角色满足一项即可。其文化具有中华传承，或本人具备儒家教育特质，或政体有功绩标记，或持有「中华」头衔。"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "另有动态要求",
+    "见原版脚本"
+   ]
+  },
+  {
+   "tag": "贸易专长",
+   "visible": [
+    "书籍类贸易专长增加"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "书籍类经验获取"
+   ]
+  }
+ ],
+ "tradition_sinophilic": [
+  {
+   "tag": "占位条件",
+   "visible": [
+    "汉文化的文化领袖与选取角色须在外交范围内。"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "另有动态要求",
+    "见原版脚本"
+   ]
+  }
+ ],
+ "tradition_tgp_japanese_houses": [
+  {
+   "tag": "占位条件",
+   "visible": [
+    "游戏规则不能禁止收养。",
+    "文化领袖的信仰须具有「法界圆融」。"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "另有动态要求",
+    "见原版脚本"
+   ]
+  }
+ ],
+ "tradition_cultivation": [
+  {
+   "tag": "占位条件",
+   "visible": [
+    "选取角色满足一项即可。其文化具有中华传承，或本人具备儒家教育特质，或政体有功绩标记，或持有「中华」头衔。"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "另有动态要求",
+    "见原版脚本"
+   ]
+  }
+ ],
+ "tradition_intensive_farming": [
+  {
+   "tag": "地形门槛",
+   "visible": [
+    "选取",
+    "至少一个",
+    "农田",
+    "洪泛平原"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "没有任何伯爵领"
+   ]
+  },
+  {
+   "tag": "占位条件",
+   "visible": [
+    "本文化或其任一祖先文化须具有中华传承。"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "另有动态要求",
+    "见原版脚本"
+   ]
+  },
+  {
+   "tag": "贸易专长",
+   "visible": [
+    "谷物类贸易专长增加"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "谷物类经验获取"
+   ]
+  }
+ ],
+ "innovation_zweihanders": [
+  {
+   "tag": "地域革新",
+   "visible": [
+    "德意志",
+    "地区占比 ≥ 10%",
+    "文化占比 ≥ 40%",
+    "任意一项",
+    "当地本文化数",
+    "该地区总数",
+    "本文化总数"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": []
+  }
+ ],
+ "innovation_legionnaires": [
+  {
+   "tag": "占位条件",
+   "visible": [
+    "本文化为罗马文化，或文化领袖的主头衔是罗马帝国、东罗马帝国或罗马共和国。仅持有拜占庭帝国不满足后一项。"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "另有动态要求",
+    "见原版脚本"
+   ]
+  }
+ ],
+ "innovation_desert_tactics": [
+  {
+   "tag": "占位条件",
+   "visible": [
+    "普通研究候选检查本文化是否已经拥有这项革新。仅凭此处无法推导首次获得途径，另查历史或脚本授予。"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "另有动态要求",
+    "见原版脚本"
+   ]
+  }
+ ],
+ "innovation_caballeros": [
+  {
+   "tag": "地域革新",
+   "visible": [
+    "伊比利亚",
+    "地区占比 ≥ 10%",
+    "文化占比 ≥ 40%",
+    "任意一项",
+    "当地本文化数",
+    "该地区总数",
+    "本文化总数"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": []
+  }
+ ],
+ "innovation_hobbies": [
+  {
+   "tag": "地域革新",
+   "visible": [
+    "不列颠群岛",
+    "地区占比 ≥ 10%",
+    "文化占比 ≥ 40%",
+    "任意一项",
+    "当地本文化数",
+    "该地区总数",
+    "本文化总数"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": []
+  }
+ ],
+ "innovation_bamboo_bows": [
+  {
+   "tag": "地域革新",
+   "visible": [
+    "印度",
+    "地区占比 ≥ 10%",
+    "文化占比 ≥ 40%",
+    "任意一项",
+    "当地本文化数",
+    "该地区总数",
+    "本文化总数"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": []
+  }
+ ],
+ "innovation_sahel_horsemen": [
+  {
+   "tag": "地域革新",
+   "visible": [
+    "萨赫勒",
+    "地区占比 ≥ 10%",
+    "文化占比 ≥ 40%",
+    "任意一项",
+    "当地本文化数",
+    "该地区总数",
+    "本文化总数"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": []
+  }
+ ],
+ "innovation_repeating_crossbow": [
+  {
+   "tag": "占位条件",
+   "visible": [
+    "启用「天下万民」时，限党项文化或具备「兵法」传统所赋解锁参数的文化。",
+    "未启用「天下万民」时，限中华传承或党项文化。"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "另有动态要求",
+    "见原版脚本"
+   ]
+  }
+ ],
+ "innovation_pole_vault": [
+  {
+   "tag": "占位条件",
+   "visible": [
+    "本文化是关切文化，或其祖先文化中包括关切。"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "另有动态要求",
+    "见原版脚本"
+   ]
+  }
+ ],
+ "innovation_reconquista": [
+  {
+   "tag": "地域革新",
+   "visible": [
+    "伊比利亚",
+    "地区占比 ≥ 10%",
+    "文化占比 ≥ 40%",
+    "任意一项",
+    "当地本文化数",
+    "该地区总数",
+    "本文化总数"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": []
+  }
+ ],
+ "innovation_ghilman": [
+  {
+   "tag": "地域革新",
+   "visible": [
+    "阿拉伯",
+    "地区占比 ≥ 10%",
+    "文化占比 ≥ 40%",
+    "任意一项",
+    "当地本文化数",
+    "该地区总数",
+    "本文化总数"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": []
+  }
+ ],
+ "innovation_east_settling": [
+  {
+   "tag": "地域革新",
+   "visible": [
+    "东德意志",
+    "地区占比 ≥ 10%",
+    "文化占比 ≥ 40%",
+    "任意一项",
+    "当地本文化数",
+    "该地区总数",
+    "本文化总数"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": []
+  }
+ ],
+ "innovation_seigneurialism": [
+  {
+   "tag": "地域革新",
+   "visible": [
+    "法兰克",
+    "地区占比 ≥ 10%",
+    "文化占比 ≥ 40%",
+    "任意一项",
+    "当地本文化数",
+    "该地区总数",
+    "本文化总数"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": []
+  }
+ ],
+ "innovation_muladi": [
+  {
+   "tag": "地域革新",
+   "visible": [
+    "北非",
+    "地区占比 ≥ 10%",
+    "文化占比 ≥ 40%",
+    "任意一项",
+    "当地本文化数",
+    "该地区总数",
+    "本文化总数"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": []
+  }
+ ],
+ "innovation_wierdijks": [
+  {
+   "tag": "地域革新",
+   "visible": [
+    "尼德兰",
+    "地区占比 ≥ 10%",
+    "文化占比 ≥ 40%",
+    "任意一项",
+    "当地本文化数",
+    "该地区总数",
+    "本文化总数"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": []
+  }
+ ],
+ "innovation_deccan_unity": [
+  {
+   "tag": "地域革新",
+   "visible": [
+    "达嚫印度",
+    "地区占比 ≥ 10%",
+    "文化占比 ≥ 40%",
+    "任意一项",
+    "当地本文化数",
+    "该地区总数",
+    "本文化总数"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": []
+  }
+ ],
+ "innovation_longboats": [
+  {
+   "tag": "地域革新",
+   "visible": [
+    "北欧",
+    "地区占比 ≥ 10%",
+    "文化占比 ≥ 40%",
+    "任意一项",
+    "当地本文化数",
+    "该地区总数",
+    "本文化总数"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": []
+  }
+ ],
+ "innovation_elephantry": [
+  {
+   "tag": "地域革新",
+   "visible": [
+    "印度或东南亚",
+    "地区占比 ≥ 10%",
+    "文化占比 ≥ 40%",
+    "任意一项",
+    "当地本文化数",
+    "该地区总数",
+    "本文化总数"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": []
+  }
+ ],
+ "innovation_war_camels": [
+  {
+   "tag": "地域革新",
+   "visible": [
+    "中东、波斯或北非",
+    "地区占比 ≥ 10%",
+    "文化占比 ≥ 40%",
+    "任意一项",
+    "当地本文化数",
+    "该地区总数",
+    "本文化总数"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": []
+  }
+ ],
+ "innovation_carpet_weaving": [
+  {
+   "tag": "地域革新",
+   "visible": [
+    "绒毯编织产区",
+    "地区占比 ≥ 10%",
+    "文化占比 ≥ 40%",
+    "任意一项",
+    "当地本文化数",
+    "该地区总数",
+    "本文化总数"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": []
+  }
+ ],
+ "innovation_wootz_steel": [
+  {
+   "tag": "地域革新",
+   "visible": [
+    "达嚫印度",
+    "地区占比 ≥ 10%",
+    "文化占比 ≥ 40%",
+    "任意一项",
+    "当地本文化数",
+    "该地区总数",
+    "本文化总数"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": []
+  }
+ ],
+ "innovation_african_canoes": [
+  {
+   "tag": "地域革新",
+   "visible": [
+    "西非",
+    "地区占比 ≥ 10%",
+    "文化占比 ≥ 40%",
+    "任意一项",
+    "当地本文化数",
+    "该地区总数",
+    "本文化总数"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": []
+  }
+ ],
+ "innovation_mead_brewing": [
+  {
+   "tag": "地域革新",
+   "visible": [
+    "蜜酒酿造区域",
+    "地区占比 ≥ 10%",
+    "文化占比 ≥ 40%",
+    "任意一项",
+    "当地本文化数",
+    "该地区总数",
+    "本文化总数"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": []
+  }
+ ],
+ "innovation_rice_wine_brewing": [
+  {
+   "tag": "地域革新",
+   "visible": [
+    "米酒酿造区",
+    "地区占比 ≥ 10%",
+    "文化占比 ≥ 40%",
+    "任意一项",
+    "当地本文化数",
+    "该地区总数",
+    "本文化总数"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": []
+  }
+ ],
+ "innovation_damascus_steel": [
+  {
+   "tag": "地域革新",
+   "visible": [
+    "大马士革钢区域",
+    "地区占比 ≥ 10%",
+    "文化占比 ≥ 40%",
+    "任意一项",
+    "当地本文化数",
+    "该地区总数",
+    "本文化总数"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": []
+  }
+ ],
+ "innovation_varangian_adventurers": [
+  {
+   "tag": "占位条件",
+   "visible": [
+    "任一即可。已拥有本革新、北日耳曼传承、诺曼文化、祖先为诺斯文化、爱沙尼亚文化或其后裔。仍须遵守扩展与时代限制。",
+    "尚未达到中世纪早期或更晚时代。"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "另有动态要求",
+    "见原版脚本"
+   ]
+  }
+ ],
+ "innovation_all_things": [
+  {
+   "tag": "地域革新",
+   "visible": [
+    "北欧",
+    "地区占比 ≥ 10%",
+    "文化占比 ≥ 40%",
+    "任意一项",
+    "当地本文化数",
+    "该地区总数",
+    "本文化总数"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": []
+  }
+ ],
+ "innovation_champa_rice": [
+  {
+   "tag": "占位条件",
+   "visible": [
+    "占文化直接满足此分支。其他文化需要「天下万民」或「丝绸与白银」，并符合丝路分支之一。中华传承、丝路解锁列表已有本项，或汉文化或中华头衔持有者文化已发现且本文化另满足慕华参数（有天下万民）或扶余、三韩、越传承之一（无天下万民）。"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "另有动态要求",
+    "见原版脚本"
+   ]
+  }
+ ],
+ "innovation_composite_crossbow": [
+  {
+   "tag": "名称与主体",
+   "visible": [
+    "弩手 · 伤害 +5",
+    "神臂弓手 · 伤害 +5",
+    "掩护 +5",
+    "围攻进度 +0.1"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "属性 crossbowmen",
+    "属性 shenbigong"
+   ]
+  }
+ ],
+ "innovation_tiefutu": [
+  {
+   "tag": "地域革新",
+   "visible": [
+    "东北亚",
+    "地区占比 ≥ 10%",
+    "文化占比 ≥ 40%",
+    "任意一项",
+    "当地本文化数",
+    "该地区总数",
+    "本文化总数"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": []
+  }
+ ]
+}
