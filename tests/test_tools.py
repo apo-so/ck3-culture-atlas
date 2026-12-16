@@ -67,6 +67,12 @@ class Acceptance(unittest.TestCase):
         finally:
             save(path, before)
 
+    def test_supply_labels_are_translated(self):
+        data = load(ROOT / "data/atlas.json")
+        for row in data["provision"]["rows"]:
+            for label, _, _ in row["e"]:
+                self.assertNotRegex(label, r"[a-z]+_[a-z]+", row["b"])
+
     def test_missing_entry(self):
         data = load(self.stage / "data/atlas.json")
         data[self.group].pop(next(iter(data[self.group])))

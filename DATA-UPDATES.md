@@ -1,6 +1,10 @@
 # 从游戏文件更新文化图鉴
 
-已确认的基线为《十字军之王 III》原版 Build 27144411，简体中文。图鉴工程版本为 `v0.1.1`。这两个版本号各自独立。直接重建已发布的数据请看[构建说明](BUILDING.md)，无需安装游戏。
+已确认的基线为《十字军之王 III》原版 1.21.2 Florin（Build 27406151），简体中文。图鉴工程版本为 `v0.1.2`。这两个版本号各自独立。直接重建已发布的数据请看[构建说明](BUILDING.md)，无需安装游戏。
+
+## 本版复核要点
+
+核对 `data/atlas.json` 中的 `H.cham` 与 `H.viet`，三档开局的 `innovation_elephantry` 均应保留 867 年起点。`tradition_tgp_art_of_war`（兵法）的 `monthly_merit_per_title_maa_value` 原始系数由 0.2 调为 0.8。检索「农业税」时，庄园宅邸区 I–IV 应显示中文效果名，橄榄油每份用量为 5，等级越高可满足的份数越多。
 
 ## 1. 读取本机游戏
 
@@ -34,7 +38,7 @@ python tools/update.py --game "path/to/Crusader Kings III/game" --output work/re
 
 - `tools/engine/traits/` 先从特质原文建立跨条目引用。`culture/readgame.py` 读取 `common/culture/` 中的定义和局部常量，`culture/extract.py` 整理文化、支柱、传统、革新和历史，`labels.py` 解析简中名称与效果单位。原始候选在 `raw/culture/`。
 - `tools/engine/rules.py` 分开处理采用资格、地域门槛与花费。`data/rules/gates.json` 将 98 个需解释的表达式与中文说明绑定。新增或改写表达式会要求复核，遇到 `raw/new-gates.json` 时对照区块、作用对象、组合条件、否定和数量，修订规则与测试后重跑。`raw/culture/issues.json` 记的是提取中间层的转译任务，还需对照最终 `data/atlas.json`。`data/rules/examples.json` 保存选定的演示值。
-- `tools/engine/supply.py` 从原版建筑脚本和参数读取文化关联的供货，当前 1,230 条。`raw/building-sources.json` 记录对应源数据。未写重复次数时保留空值，页面只按一份试算。
+- `tools/engine/supply.py` 从原版建筑脚本和参数读取文化关联的供货，当前 1,250 条。`raw/building-sources.json` 记录对应源数据。未写重复次数时保留空值，页面只按一份试算。
 - `culture/art.py` 按原版素材图层合成示意图，用固定随机种子保证同一组输入可复现。`data/rules/art-inputs.json` 记录图层、文化定义和成图校验值。输入清单及内容均一致时可复用，强制全量重绘可用 `--fresh-art`。本版 364 个素材索引复用 295 份不同 WebP。
 
 ### 复核示例

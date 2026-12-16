@@ -2,10 +2,10 @@
 
 ## 从干净源码生成两份离线页面
 
-下载 [v0.1.1 源码 ZIP](https://github.com/apo-so/ck3-culture-atlas/archive/refs/tags/v0.1.1.zip) 并解压，或从 GitHub 检出发行标签。以下命令都在仓库根目录执行。
+下载 [v0.1.2 源码 ZIP](https://github.com/apo-so/ck3-culture-atlas/archive/refs/tags/v0.1.2.zip) 并解压，或从 GitHub 检出发行标签。以下命令都在仓库根目录执行。
 
 ```sh
-git clone --branch v0.1.1 --depth 1 https://github.com/apo-so/ck3-culture-atlas.git
+git clone --branch v0.1.2 --depth 1 https://github.com/apo-so/ck3-culture-atlas.git
 cd ck3-culture-atlas
 python build.py
 python tools/check.py
@@ -69,6 +69,6 @@ python tools/audit.py
 1. `check.py` 对照仓库数据，核对两版的条目、索引、图像、界面代码、清单与校验值。也支持单独指定一份 HTML。
 2. `test_tools.py` 在临时目录中修改一个条目，验证安装、备份与压缩，同时测试缺失条目、损坏的图像、错误校验值、越界路径和并发修改。它不会修改真实项目数据。
 3. `check_ui.py` 在 1440×1000 与 390×844 下离线打开实际文件，检查传统的悬浮提示、射手供货和丘陵威望费用。浏览器报错、外部请求或页面横向越界都会使测试失败。
-4. `audit.py` 默认逐个点击两版各 760 个条目，悬浮实际目录项，检查详情与提示，执行 263 组文本用例，并逐条操作 1230 条建筑供货规则，核对触发、满配和清零。最后逐条对照两版的页面摘要与交互结果。`--smoke` 只抽取每栏开头两项。可传入两个 HTML 路径核对下载件。
+4. `audit.py` 默认逐个点击两版各 760 个条目，悬浮实际目录项，检查详情与提示，执行 263 组文本用例，并逐条操作 1250 条建筑供货规则，核对触发、满配和清零。最后逐条对照两版的页面摘要与交互结果。`--smoke` 只抽取每栏开头两项。可传入两个 HTML 路径核对下载件。
 
 详细结果默认在 `work/reports/`，可用 `--reports 目录` 分开保留多轮报告。检查命令返回非零退出码时请先检查报错和对应条目。目录覆盖、数据一致和浏览器交互通过，仍不能证明每种存档组合的游戏内结算。`work/` 和 `dist/` 均由 Git 忽略。

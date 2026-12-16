@@ -258,6 +258,7 @@ directmap = dict(
     knight_effectiveness_mult="骑士战斗力",
     maritime_tax_mult="海事税",
     minority_opinion="少数群体好感",
+    monthly_agricultural_tax="农业税",
     monthly_barter_goods="易货商品",
     monthly_civic_tax="市民税",
     monthly_commerce_tax="商业税",
